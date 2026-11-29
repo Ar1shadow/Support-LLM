@@ -12,6 +12,7 @@ checkpoints/
 outputs/
 *.safetensors
 *.bin
+data/**/cache-*.arrow
 
 # 日志与缓存
 wandb/
