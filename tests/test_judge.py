@@ -91,3 +91,23 @@ def test_new_prompt_sentences():
         assert "Hedging" in t and "does not excuse it" in t
     assert "may itself contain invented items" in p
     assert "if both invent, prefer" in w
+
+def test_revise_prompt_format():
+    t = judge.REVISE.format(question="q", reply="r", problems="- p")
+    assert "{{Order Number}}" in t and "{{Customer Support Phone Number}}" in t
+    assert '{"revised": "<the full edited reply>"}' in t
+
+def test_extract_json_revised():
+    assert judge._extract_json('x {"revised": "hi"} y') == {"revised": "hi"}
+
+def test_revise_parses_and_handles_failure(monkeypatch):
+    seen = {}
+    def fake_call(prompt):
+        seen["prompt"] = prompt
+        return {"revised": "  fixed  "}
+    monkeypatch.setattr(judge, "_call", fake_call)
+    assert judge.revise("q", "r", [{"text": "555-1234", "kind": "value"}], "made up phone") == "fixed"
+    assert 'invented value: "555-1234"' in seen["prompt"] and "made up phone" in seen["prompt"]
+    for bad in (None, {"revised": ""}, {"revised": 3}):
+        monkeypatch.setattr(judge, "_call", lambda prompt, b=bad: b)
+        assert judge.revise("q", "r", []) is None

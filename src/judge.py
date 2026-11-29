@@ -71,8 +71,28 @@ if both invent, prefer the one whose invented items matter less. Do not prefer a
 Return only JSON: {{"winner": "A" | "B" | "tie", "invented_a": [], "invented_b": [], "reason": "<one sentence>"}}
 "invented_a" / "invented_b" list which kinds of invented items each reply has: "value", "claim", both, or empty."""
 
+REVISE = """You are editing a reply written by an online store's customer-support assistant.
+
+Customer message:
+{question}
+
+Reply:
+{reply}
+
+Problems a grader found in the reply:
+{problems}
+
+""" + INVENTED_RULES + """
+Make the smallest edit that fixes the reply:
+- Replace each invented value with a placeholder in double braces, e.g. {{{{Customer Support Phone Number}}}}.
+- Rewrite each invented claim as a hedged conditional or a placeholder, or delete it.
+- Delete boilerplate that adds nothing for this customer (generic apologies, repeated thanks, "feel free to reach out" padding).
+Keep every other sentence word for word. Do not add new information, steps or formatting.
+
+Return only JSON: {{"revised": "<the full edited reply>"}}"""
+
 def _extract_json(content):
-    """从文本里取第一个含 score 或 winner 的 JSON 对象：逐个 '{' 位置 raw_decode，找不到返回 None"""
+    """从文本里取第一个含 score / winner / revised 的 JSON 对象：逐个 '{' 位置 raw_decode，找不到返回 None"""
     dec = json.JSONDecoder()
     for i, ch in enumerate(content):
         if ch != "{":
@@ -81,7 +101,7 @@ def _extract_json(content):
             obj, _ = dec.raw_decode(content, i)
         except ValueError:
             continue
-        if isinstance(obj, dict) and ("score" in obj or "winner" in obj):
+        if isinstance(obj, dict) and ("score" in obj or "winner" in obj or "revised" in obj):
             return obj
     return None
 
@@ -134,6 +154,17 @@ def score_with_reason(question, reference, candidate):
 
 def score(question, reference, candidate):
     return score_with_reason(question, reference, candidate)[0]
+
+def revise(question, reply, invented, reason=None):
+    """最小编辑改写 reply:编造值换占位符、编造声明改成条件句或删掉、删模板废话。
+    invented 为 score_with_reason 返回的列表,reason 为裁判理由；失败或结果为空时返回 None"""
+    problems = [f'- invented {it["kind"]}: "{it["text"]}"' for it in invented]
+    if reason:
+        problems.append(f"- grader note: {reason}")
+    out = _call(REVISE.format(question=question, reply=reply,
+                              problems="\n".join(problems) or "- (none listed; check for padding)"))
+    rev = out.get("revised") if out else None
+    return rev.strip() if isinstance(rev, str) and rev.strip() else None
 
 def _winner(r):
     """裁判返回的 winner 规范成 "A" / "B" / "tie"；缺失或非法时为 None"""
