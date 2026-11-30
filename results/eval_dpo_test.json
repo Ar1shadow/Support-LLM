@@ -1,0 +1,1299 @@
+{
+  "summary": {
+    "rubric": "v3",
+    "n": 270,
+    "n_valid": 270,
+    "judge_mean": 7.396296296296296,
+    "judge_ci95": [
+      7.07037037037037,
+      7.711111111111111
+    ],
+    "invented_rate": 0,
+    "judge_value_rate": 0.03333333333333333,
+    "judge_claim_rate": 0.1925925925925926,
+    "judge_any_invented_rate": 0.2111111111111111,
+    "placeholder_rate": 0.5555555555555556,
+    "mean_words": 100.64814814814815
+  },
+  "scores": [
+    9,
+    10,
+    9,
+    10,
+    10,
+    9,
+    10,
+    10,
+    8,
+    9,
+    8,
+    3,
+    9,
+    2,
+    2,
+    2,
+    8,
+    8,
+    2,
+    9,
+    9,
+    10,
+    7,
+    8,
+    9,
+    7,
+    4,
+    10,
+    7,
+    9,
+    7,
+    8,
+    9,
+    2,
+    3,
+    7,
+    8,
+    8,
+    9,
+    8,
+    9,
+    10,
+    8,
+    8,
+    8,
+    9,
+    9,
+    7,
+    7,
+    8,
+    8,
+    2,
+    2,
+    2,
+    3,
+    4,
+    7,
+    9,
+    2,
+    2,
+    8,
+    9,
+    8,
+    2,
+    3,
+    8,
+    8,
+    9,
+    8,
+    4,
+    9,
+    8,
+    9,
+    10,
+    9,
+    8,
+    6,
+    3,
+    7,
+    8,
+    10,
+    10,
+    10,
+    10,
+    8,
+    10,
+    3,
+    9,
+    7,
+    10,
+    3,
+    2,
+    2,
+    9,
+    3,
+    8,
+    10,
+    9,
+    8,
+    7,
+    3,
+    9,
+    8,
+    4,
+    3,
+    8,
+    8,
+    4,
+    9,
+    8,
+    8,
+    8,
+    9,
+    9,
+    3,
+    3,
+    9,
+    8,
+    9,
+    8,
+    3,
+    9,
+    2,
+    3,
+    2,
+    3,
+    3,
+    4,
+    3,
+    2,
+    9,
+    9,
+    10,
+    10,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    8,
+    10,
+    8,
+    7,
+    10,
+    8,
+    9,
+    8,
+    7,
+    8,
+    8,
+    9,
+    6,
+    9,
+    10,
+    7,
+    10,
+    9,
+    9,
+    9,
+    4,
+    8,
+    6,
+    3,
+    9,
+    4,
+    8,
+    6,
+    3,
+    7,
+    2,
+    10,
+    10,
+    4,
+    9,
+    10,
+    2,
+    8,
+    9,
+    9,
+    3,
+    7,
+    9,
+    9,
+    8,
+    9,
+    6,
+    9,
+    9,
+    3,
+    3,
+    9,
+    9,
+    7,
+    7,
+    9,
+    8,
+    7,
+    9,
+    10,
+    10,
+    8,
+    3,
+    7,
+    8,
+    4,
+    10,
+    8,
+    9,
+    9,
+    8,
+    7,
+    9,
+    9,
+    2,
+    9,
+    5,
+    8,
+    3,
+    9,
+    8,
+    10,
+    8,
+    7,
+    9,
+    9,
+    2,
+    10,
+    2,
+    9,
+    9,
+    10,
+    9,
+    10,
+    10,
+    10,
+    9,
+    9,
+    9,
+    8,
+    9,
+    8,
+    8,
+    10,
+    3,
+    9,
+    10,
+    9,
+    10,
+    8,
+    10,
+    10,
+    8,
+    8,
+    9,
+    10,
+    10,
+    10,
+    10,
+    9,
+    8,
+    9,
+    10,
+    10,
+    2,
+    8,
+    4,
+    10,
+    8,
+    8
+  ],
+  "reasons": [
+    "The reply directly addresses the payment problem with clear, actionable troubleshooting steps and uses placeholders for contact details without inventing store-specific facts.",
+    "The reply directly addresses the cancellation request with clear, actionable steps and uses placeholders for all store-specific details without inventing any facts.",
+    "The reply directly addresses the cancellation request with clear, actionable placeholder-based steps and a polite, professional tone without inventing store-specific details.",
+    "The reply directly addresses the cancellation request, provides clear actionable steps, uses placeholders for store-specific details, and maintains a professional tone without inventing facts.",
+    "The candidate addresses the cancellation request with concrete steps, uses only placeholders for unknown details, and maintains a professional, polite tone without invented values or claims.",
+    "The reply directly addresses the cancellation request with clear, actionable steps and uses placeholders for all store-specific details without inventing facts.",
+    "The reply directly answers where to cancel the order with clear, actionable steps and uses placeholders for all store-specific details without inventing facts.",
+    "The reply directly addresses the cancellation request, provides clear actionable steps, uses placeholders for store-specific details, and maintains a professional tone without inventing facts.",
+    "The reply addresses cancellation with concrete step-by-step instructions using placeholders for store-specific details, invents no facts, and maintains a professional tone, though it does not first clarify the customer's specific question.",
+    "The reply directly addresses the cancellation request with clear, actionable steps using placeholders for store-specific details and maintains a professional tone.",
+    "The reply directly addresses the removal request with concrete generic self-service steps and a polite tone, without inventing store-specific details.",
+    "The reply gives concrete steps but its main instructions rely on an unverified store capability to modify items after purchase, so the customer is likely to act on an invented claim.",
+    "The reply directly addresses the swap request, asks for the necessary article and replacement details, and avoids inventing any policies or concrete values.",
+    "The main answer depends on an unverified self-service modify/change capability that is stated as fact without a placeholder.",
+    "The main answer relies on the invented store-specific capability that the customer can modify an existing order online via an Add Items/Modify Order option.",
+    "The reply's main instructions depend on an invented self-service order-editing capability and buttons rather than asking what change is needed or stating only placeholder-safe support options.",
+    "The reply directly addresses the swap request with concrete generic steps, uses the order-number placeholder, and stays professional, though it does not confirm the specific item or swap eligibility.",
+    "The reply directly addresses the modification request with actionable generic steps and uses placeholders for contact details, with a polite tone.",
+    "The main answer relies on unstated store capabilities, especially an Edit/Update button and the ability to change items or quantities, so the customer could follow steps that may not exist.",
+    "The reply directly addresses the removal request with clear, generic steps and uses placeholders for support contact details without inventing store-specific facts.",
+    "The reply directly answers the question with clear, generic steps and a polite offer of further help, without inventing store-specific facts.",
+    "The reply directly addresses the address-update request with clear, generic, actionable steps and no invented store-specific values or claims.",
+    "The reply politely addresses the address-update issue with concrete generic steps, but it does not ask for the specific error details that would best help troubleshoot.",
+    "The reply directly addresses the address-modification issue with clear generic steps and a polite support fallback, without inventing store-specific facts.",
+    "The reply directly addresses the address modification request with clear, generic, actionable steps and contains no invented store-specific facts.",
+    "The reply gives clear, generic self-service steps for editing an address and maintains a polite tone, though it does not directly offer to update the address or request the needed details.",
+    "The reply gives clear generic steps, but it invents a Live Chat support capability without a placeholder, though this is only a minor fallback aside.",
+    "The reply directly addresses the request with clear, generic, actionable steps and a polite offer of further assistance, without inventing store-specific details.",
+    "The reply gives clear, actionable self-service steps for updating an address and uses a polite tone, but it does not directly collect the correct address or offer to update it for the customer as the reference does.",
+    "The reply directly addresses the address-change request with clear, generic self-service steps and a polite offer for further help, without inventing store-specific facts.",
+    "The reply politely addresses the request and gives generic, actionable account-navigation steps without inventing store-specific values or policies, though it is somewhat vague about where the fee appears.",
+    "The reply directly answers where to find early termination fees and gives a clear, generic action without inventing store-specific details.",
+    "The reply directly addresses the request with clear, generic account-navigation steps and a polite offer of further help, without inventing concrete store-specific values or rules.",
+    "The reply invents a specific website tab for withdrawal charges, and the main instructions depend on it.",
+    "The reply gives actionable steps, but its main instruction relies on an invented store-specific section rather than a placeholder or verified capability.",
+    "The reply politely addresses the request and asks for account details to proceed, but it offers only a vague next step rather than concrete instructions for checking early exit fees.",
+    "The reply directly addresses the withdrawal charges request with clear login and navigation steps in a polite tone, though its section guidance is somewhat vague compared with the reference.",
+    "The reply directly answers the question with polite, generic, actionable navigation steps and does not invent store-specific values or policies.",
+    "The reply directly answers the question with clear, actionable account-navigation steps and a polite offer of further help, without concrete invented values or policies.",
+    "The reply directly answers where to check the termination penalty and gives a clear, relevant step without inventing specific fees, policies, or contact details.",
+    "The reply acknowledges the request, asks for useful details to locate the bill, uses a placeholder for the invoice number, and maintains a polite concise tone.",
+    "The reply directly addresses the invoice request with clear, generic self-service steps, uses a placeholder rather than inventing details, and maintains a polite, concise tone.",
+    "The reply directly addresses the request with clear, generic steps to find the invoice and uses a placeholder for the invoice number without inventing store-specific facts.",
+    "The reply acknowledges the bill-location request, asks for useful additional details, uses a safe placeholder, and remains professional, though it could offer more concrete next steps.",
+    "The reply directly addresses the lost-bills request, politely asks for clarifying details using placeholders, and avoids inventing any facts.",
+    "The reply directly answers the request with clear, generic steps and uses placeholders without inventing store-specific details.",
+    "The reply directly addresses the customer's confusion with clear, actionable steps and uses a placeholder for the invoice number without inventing store-specific details.",
+    "The reply politely acknowledges the request and asks for useful clarifying details, but it does not yet locate the bill or provide concrete search steps.",
+    "The reply acknowledges the request and asks for additional details without inventing facts, though it provides limited concrete help for locating the bill.",
+    "The reply directly acknowledges the request, asks for the necessary date range or details without inventing facts, and maintains a professional tone, though it offers limited concrete guidance beyond clarification.",
+    "The reply politely addresses the request and gives a clear, actionable way to check payment methods without inventing a list of accepted methods.",
+    "The answer's core list of accepted payment methods is invented store-specific information rather than placeholders.",
+    "The reply directly answers the question but invents a specific list of accepted payment methods, so the main answer relies on unsupported store data.",
+    "The reply invents that the store website has a Payment Options/Checkout section with a comprehensive payment-method list, and the entire answer depends on that unverified claim.",
+    "The reply gives clear steps and uses placeholders, but it invents a Live Chat support channel that the customer could try to use.",
+    "The answer is actionable and uses placeholders for unknown contact details, but it invents the store-specific availability of Live Chat as a support channel.",
+    "The reply gives clear, generic steps to view payment methods using a placeholder URL and does not invent store-specific details, though it does not directly list the payment modalities and includes some padding.",
+    "The reply directly answers the question, gives clear actionable steps using a placeholder for the URL, and avoids inventing specific payment methods or store policies.",
+    "The reply directly answers the question with a concrete list of accepted payment methods, but those store-specific payment options are stated as facts without placeholders, so the main answer is invented.",
+    "The reply's main instructions depend on asserting a specific website tab and expandable payment-methods list that were not provided.",
+    "The reply directly answers the refund-scenario question with clear generic cases and next steps, without inventing store-specific values or policies, though the opening promise is slightly awkward.",
+    "The reply directly answers the customer’s question with clear refund scenarios and next steps, uses a professional tone, and does not invent concrete store-specific details.",
+    "The reply addresses the reimbursement policy request with clear policy categories and a placeholder-based support contact, without inventing concrete store details.",
+    "The reply invents store-specific refund-policy rules and categories instead of simply directing the customer to the actual policy or using placeholders.",
+    "The main answer depends on an invented processing timeframe, though it otherwise addresses the question and offers general next steps.",
+    "The reply directly answers the refund-scenarios question with a clear, polite list and no concrete invented values or store-specific claims, though the actionable steps are somewhat general.",
+    "The reply directly answers the refund-eligibility question with clear scenarios and next steps, and it avoids concrete invented policies or values.",
+    "The reply directly answers the refund-situations question, gives clear general scenarios and next steps, and avoids inventing concrete store policies or values.",
+    "The reply directly addresses the customer's question with clear refund scenarios and polite next steps, without inventing concrete values or store-specific claims.",
+    "The main refund-checking steps are actionable and placeholder-safe, but the reply invents a Live Chat support capability.",
+    "The reply directly answers how to make a consumer claim, provides clear actionable steps, and uses placeholders for store-specific contact details without inventing facts.",
+    "The reply politely addresses the complaint request and gives a concrete next step to provide details and evidence, without inventing facts or policies.",
+    "The reply directly addresses the claim request, asks for concrete details needed to proceed, and remains professional without inventing facts.",
+    "The reply directly addresses the customer's request, gives clear actionable steps for filing a reclamation, uses a polite professional tone, and does not invent any values or store-specific claims.",
+    "The reply directly addresses the claim request, asks for concrete details needed to proceed, uses a professional tone, and does not invent any store-specific facts or values.",
+    "The reply directly addresses the complaint request and asks for actionable details in a professional tone without inventing facts.",
+    "The reply is polite and asks for relevant details but gives only limited actionable guidance for actually filing a consumer complaint.",
+    "The candidate invents the store's Live Chat capability without a placeholder, which the customer might rely on.",
+    "The reply is polite and directly asks for the reclamation details, but it could be more concrete and actionable by specifying what information to provide.",
+    "The reply directly acknowledges the claim request, asks for claim details and supporting documentation, and stays polite without inventing store-specific facts.",
+    "The reply directly addresses the customer's request, provides clear actionable contact steps using only placeholders for store-specific details, and maintains a polite, concise tone.",
+    "The reply directly answers the customer’s question about when to reach customer service, uses a placeholder for the unknown hours, and communicates the next step clearly and politely without inventing details.",
+    "The reply directly answers the customer's question with the support-hours placeholder, stays professional, and avoids inventing any facts.",
+    "The reply directly addresses the customer’s request with actionable contact methods, uses placeholders for store-specific details, and maintains a professional concise tone.",
+    "The reply directly answers the customer’s question about support hours using a placeholder for the store’s actual hours, with a polite and concise tone, though it does not ask for region-specific clarification.",
+    "The reply directly answers the customer's question using a placeholder for the store's actual customer support hours, stays polite and concise, and does not invent any facts.",
+    "The reply gives actionable contact options, but it invents a live-chat capability without a placeholder, so the customer could rely on an unverified channel.",
+    "The reply directly answers how to check customer assistance hours, gives a clear actionable step using a placeholder URL, and stays polite without inventing specific values or policies.",
+    "The reply politely provides a concrete phone number placeholder and support hours, but it does not explicitly confirm that the number is free or toll-free as the customer asked.",
+    "The reply directly answers the customer's question using the approved placeholder for support hours, stays polite and concise, and does not invent any facts.",
+    "The reply gives generic steps but asserts that the store has chat/call support options without placeholders, so the main guidance may mislead the customer.",
+    "The reply's main answer depends on claiming it can transfer the customer to a live agent, which is an unverified store capability instead of concrete steps or a placeholder.",
+    "The main answer depends on an unverified claim that the assistant can transfer the customer to a live operator, and it gives no concrete steps beyond waiting.",
+    "The reply directly answers how to reach a human agent with concrete phone steps and a placeholder for the real number, without inventing store-specific details.",
+    "The reply addresses the question and uses placeholders for phone/URL/hours, but it invents the store-specific capability of Live Chat without a placeholder, which the customer may rely on.",
+    "The reply directly acknowledges the request for a live agent, stays professional and concise, and promises to connect the customer without inventing store-specific details.",
+    "The reply directly answers the request with clear, actionable steps and uses a placeholder for the website URL without inventing store-specific details.",
+    "The reply directly answers the request, provides clear actionable steps, and avoids concrete invented details or store-specific claims.",
+    "The reply directly addresses the request to contact a human agent and politely offers to connect the customer, with no invented concrete values or store-specific claims.",
+    "The reply politely acknowledges the customer's request for an agent and indicates a transfer, but it offers only a vague waiting step rather than a concrete handoff instruction.",
+    "The reply gives clear actionable steps, but it invents a confirmation-email completion flow and a Live Chat support channel, which the customer may rely on.",
+    "The reply directly answers with clear, generic account-creation steps, uses the required placeholder, and stays professional without adding store-specific facts.",
+    "The reply gives clear, actionable account-creation steps using placeholders for store-specific details and maintains a polite tone without inventing facts.",
+    "The reply gives clear account-creation steps and uses placeholders for the URL and phone number, but it invents a Live Chat support capability.",
+    "The reply gives useful account-creation steps, but it invents a store-specific discount benefit that the customer may rely on.",
+    "The reply directly addresses the request, asks for the necessary information to begin creating the premium account, and provides a clear next step without inventing store-specific details.",
+    "The reply directly addresses the account-creation request, asks for concrete necessary details, uses a placeholder for the account category, and maintains a professional tone without inventing facts.",
+    "The reply gives clear registration steps but invents the store-specific availability of Live Chat, lowering the score despite appropriate placeholders.",
+    "The reply directly addresses account creation with clear, actionable steps and uses a placeholder for the website URL without inventing store-specific facts.",
+    "The reply directly addresses opening an account for the daughter, asks for concrete information to proceed, uses a placeholder for account type, and maintains a professional tone without inventing store-specific values or claims.",
+    "The reply addresses the cancellation request with clear, actionable generic steps and uses placeholders for support contact details, without inventing concrete values or policies.",
+    "The reply directly addresses the cancellation request with clear generic steps and a polite tone, without inventing store-specific details.",
+    "The reply directly answers the deletion request with clear, generic steps and a polite tone, without inventing any store-specific details or policies.",
+    "The reply directly addresses account closure with clear, generic steps and a professional tone without inventing store-specific details.",
+    "It gives clear steps and a polite tone, but the main cancellation path invents a subscription-management flow not supported by the customer's message.",
+    "The reply gives generic actionable steps, but it invents a store-specific deletion policy about permanent data removal that the customer may rely on.",
+    "The reply directly addresses account deletion with clear generic steps, avoids inventing store-specific details, and maintains a professional tone, with only minor grammar awkwardness.",
+    "The reply directly addresses the cancellation request with clear generic steps and uses placeholders for support details, with no invented values or claims.",
+    "The reply directly answers the request with clear, generic deletion steps and a polite tone, without inventing store-specific details.",
+    "The reply directly addresses the cancellation request with clear generic steps and uses placeholders rather than inventing store-specific details.",
+    "The reply gives actionable steps but invents a specific store UI tab that the customer is likely to look for, lowering the score below 5.",
+    "The reply directly lists the available shipment options with placeholders for unknown details, uses a professional tone, and does not invent concrete store facts.",
+    "The main shipment-method answer includes an unverified overnight option and a concrete next-business-day delivery promise, so the customer could rely on invented shipping details.",
+    "The reply answers the shipping-method question and uses placeholders for delivery ranges and store location, but it invents a popularity claim and a concrete next-business-day guarantee that the customer could rely on.",
+    "The main answer depends on an unverified store-specific claim that shipping options are shown in a product-page section/tab.",
+    "The reply addresses the delivery-method request with clear options, but it invents a concrete next-business-day delivery time and an unsupported popularity claim.",
+    "The reply addresses the delivery-method request and uses placeholders for most timing/location details, but it invents a concrete delivery time for Overnight Shipping instead of using a placeholder.",
+    "The reply addresses shipment methods and uses placeholders for specifics, but it invents the store-specific claim that Standard Shipping is the 'most popular option.'",
+    "The reply addresses shipping options but invents store-specific popularity and a concrete overnight delivery time, which the customer may rely on.",
+    "The answer depends on the invented store-specific claim that delivery options are shown in a labeled section on each product page.",
+    "It directly addresses the request by asking for an order or tracking number placeholder and promising an accurate delivery update, with a polite and concise tone.",
+    "The reply directly addresses the delivery-time question, asks for the necessary placeholder order or tracking number, and stays professional without inventing any store-specific facts.",
+    "The reply directly addresses the request for delivery timing by asking for the necessary tracking or order number and promising an accurate update without inventing any facts.",
+    "The reply directly addresses the delivery-time question, requests the necessary order or tracking number via placeholders, and gives clear next steps in a polite, concise tone without inventing facts.",
+    "The reply directly answers how to check shipping time with concrete, generic self-service steps and a polite tone, without inventing any store-specific values or claims.",
+    "The reply addresses the delivery-time request, asks for a tracking or order number using placeholders, and avoids inventing any values or claims.",
+    "The reply directly addresses the delivery-date question, asks for the necessary order or tracking number using placeholders, and gives a clear next step in a polite, professional tone without inventing facts.",
+    "The reply directly addresses the delivery estimate request, asks for the necessary order or tracking number via placeholders, and maintains a concise, professional tone without inventing facts.",
+    "The reply directly addresses the delivery-time question, asks for the relevant order or tracking reference via placeholders, and maintains a professional tone without inventing details.",
+    "The candidate directly addresses the delivery-time inquiry, requests the necessary tracking or order number via placeholders, and maintains a professional tone without inventing any facts.",
+    "The reply directly addresses correcting details on the gold account with clear, generic steps and contains no invented values or store-specific claims.",
+    "The reply directly answers the question with clear, actionable, generic account-update steps and maintains a polite, professional tone without inventing store-specific facts.",
+    "The reply gives concrete generic steps for updating account data using placeholders and maintains a polite tone, though it is somewhat padded and does not first clarify which specific data the customer wants changed.",
+    "The reply addresses the vague request with generic, actionable account-update steps and offers further help, though it opens with unnecessary exclamatory padding.",
+    "The reply directly answers the question with clear, generic steps for updating user information, stays professional, and does not invent store-specific facts.",
+    "The reply addresses the request with clear, generic account-update steps and no invented values or store-specific claims, though it includes some unnecessary enthusiastic padding.",
+    "The reply directly addresses the account-detail update request with clear, generic steps and uses placeholders without inventing any store-specific values or claims.",
+    "The reply addresses the request with generic, actionable account-editing steps and invents no concrete values or store-specific claims, though it includes some unnecessary enthusiastic padding.",
+    "The reply addresses the request with generic, actionable edit-account steps and invents no store-specific facts, though it is somewhat padded and does not clarify which details need editing.",
+    "The reply directly addresses the profile-modification request with clear, generic steps and does not invent any store-specific facts or values, though it includes some unnecessary padding.",
+    "The reply directly addresses the download request and provides clear, generic self-service steps without inventing store-specific facts.",
+    "The reply directly addresses the download request with clear, generic steps and correctly uses a placeholder for the bill number without inventing store-specific details.",
+    "The reply gives clear generic self-service steps and a polite tone, but it does not directly retrieve the requested invoice or ask for the identifying details needed to locate it.",
+    "The reply clearly addresses the request, asks for a date range using a valid placeholder, stays polite and concise, and contains no invented facts or claims.",
+    "The reply directly addresses the invoice download request with clear, actionable steps, uses a placeholder for the invoice number, and maintains a professional tone without invented details.",
+    "The reply gives concrete self-service steps and uses placeholders safely, but it does not actually retrieve the invoice or fully resolve the customer's direct request and includes some padding.",
+    "The reply directly answers the question with clear, generic download steps, uses placeholders rather than invented store details, and maintains a professional, concise tone.",
+    "The reply directly addresses the request, asks for the needed email address, and provides a clear next step without inventing any concrete details or policies.",
+    "The reply directly addresses the invoice download request with clear, generic steps and uses a placeholder rather than inventing store-specific details.",
+    "The reply directly addresses the request with clear, numbered, actionable steps and a polite tone, without inventing store-specific facts.",
+    "The reply gives helpful concrete steps and uses placeholders for contact details, but it invents that the store offers Live Chat support, which is a store-specific capability not confirmed by the customer.",
+    "The reply directly addresses the rebate request, asks for concrete details needed to proceed, and maintains a professional tone without inventing specific values or policies.",
+    "The reply politely addresses the request for compensation help and asks for necessary details, but it provides no concrete actionable steps beyond requesting more information.",
+    "The reply gives clear generic refund steps and uses placeholders for contact details, but it invents a Live Chat support capability, which the customer may rely on.",
+    "The reply directly addresses the reimbursement request with clear, generic steps and uses placeholders for store-specific contact details without inventing facts.",
+    "The reply gives clear, actionable rebate steps, but it invents a Live Chat support capability not provided by the customer or placeholder.",
+    "The reply acknowledges the compensation request, apologizes, and asks for specific details and order information without inventing facts or store-specific policies.",
+    "The reply addresses the request and gives basic steps, but it is somewhat circular by directing the customer to customer support and lacks specific process details.",
+    "The reply addresses the request with actionable steps and uses placeholders, but it invents a store-specific Live Chat capability that the customer may rely on.",
+    "The reply directly addresses the customer's uncertainty and gives a clear first step to contact support with relevant details, without inventing specific policies or values, though it remains somewhat generic.",
+    "The main answer depends on an unverified claim that the store's website has a newsletter section and subscription form, rather than diagnosing the customer's actual newsletter-receipt issue.",
+    "The reply directly addresses the cancellation request, asks for the necessary email address, gives a clear next step, and maintains a professional tone without inventing any details.",
+    "The reply directly addresses the cancellation request, asks for the necessary email address to proceed, and uses a polite professional tone without inventing any concrete values or store-specific policies.",
+    "The reply gives actionable subscription steps, but it invents specific newsletter content that the customer did not provide.",
+    "The reply directly addresses newsletter cancellation with clear, generic actionable steps and a polite tone, without inventing specific store details or policies.",
+    "The reply directly addresses the newsletter request, asks for the necessary email address, and maintains a professional, concise tone without inventing required concrete details.",
+    "The main answer depends on an unverified store-specific navigation path and website capability, so it contains invented claims.",
+    "The reply politely addresses the newsletter subscription request and asks for the email needed to locate account details, without inventing facts or padding.",
+    "The reply directly addresses the newsletter issue, asks for the necessary email address, and provides a clear next step without inventing concrete values or store-specific policies.",
+    "The reply directly addresses the cancellation request, asks for the necessary email address, and provides a clear next step without inventing any values or store-specific claims.",
+    "The reply is polite and actionable, but it invents store-specific website sections/options and a live-chat capability, so the guidance may not match the real site.",
+    "The reply addresses the question and gives a reasonable generic path to report payment errors, but it is less concrete than it could be because it does not name a specific contact channel or use placeholders for contact details.",
+    "The reply directly addresses the payment-problem notification request, asks for concrete relevant details, and uses a professional tone without inventing store-specific facts.",
+    "The reply directly addresses the payment troubles, asks for concrete diagnostic details, remains professional and concise, and does not invent any store-specific facts or values.",
+    "The reply directly addresses how to report online payment troubles with clear, generic steps and a polite tone, without inventing concrete values or store-specific policies.",
+    "The reply directly addresses the customer's payment-problem request, asks for concrete details needed to investigate, and maintains a professional tone without inventing store-specific facts.",
+    "The reply politely acknowledges the payment problem and asks for details, but it offers no concrete troubleshooting or reporting steps beyond requesting information.",
+    "The reply directly answers how to report a payment error with clear, generic steps and a polite close, without inventing store-specific values or policies.",
+    "The reply directly addresses the payment problem, asks for concrete details to investigate, and maintains a professional tone without inventing any values or store-specific claims.",
+    "The reply answers the question with actionable contact steps, but it invents Live Chat as an available support channel, which the customer could rely on.",
+    "The reply gives clear purchase steps but invents store-specific claims about a confirmation email and website live chat.",
+    "The reply directly addresses the customer's confusion with clear, generic shopping steps, uses a placeholder for the website URL, and maintains a professional tone without inventing store-specific facts.",
+    "The reply politely addresses the request by asking which specific products the customer is interested in and offers step-by-step guidance without inventing any details.",
+    "The reply gives clear generic shopping steps and uses a placeholder for the website URL, but it does not ask which specific products the customer meant, so it is only partially tailored to the request.",
+    "The reply politely acknowledges the request and asks for clarification about the specific articles, but it provides no concrete steps beyond requesting more details.",
+    "The reply politely addresses the request and asks for the specific product details needed to provide concrete buying assistance, with no invented facts or claims.",
+    "The reply politely addresses the purchase request and asks for the specific product details needed to proceed, without inventing any values or claims.",
+    "The reply politely addresses the request by asking for the missing product details but offers only a minimal actionable next step and no concrete acquisition guidance.",
+    "The reply politely addresses the request and asks for the specific article details needed to proceed, with no invented values or claims.",
+    "The reply directly addresses the customer's confusion with clear, generic purchase steps and a polite offer of further help, without inventing store-specific details.",
+    "The reply directly addresses the password reset request with clear, actionable steps, uses placeholders for store-specific details, and maintains a professional, concise tone without inventing facts.",
+    "The reply directly addresses the PIN reset request with clear, placeholder-based steps and no invented store-specific facts, though the guidance is fairly generic.",
+    "The reply gives actionable recovery steps, but it invents store-specific verification and notification details instead of using placeholders.",
+    "The reply addresses the PIN reset request with clear generic steps and a polite tone, though it assumes the customer can log in with their current PIN and lacks placeholders for exact navigation details.",
+    "The reply directly addresses the reset request with clear generic steps and a polite tone, without inventing store-specific values or policies.",
+    "The reply gives clear actionable PIN-recovery steps, but it invents a Live Chat support capability not provided as a placeholder.",
+    "The reply directly addresses the password reset request with clear, actionable steps, uses placeholders for store-specific details, and avoids invented facts or padding.",
+    "The reply directly addresses the PIN restoration request with clear generic steps and no invented store-specific values or claims.",
+    "The candidate directly addresses the lost PIN issue with clear reset steps, uses placeholders for store-specific details, and maintains a professional tone without padding.",
+    "It directly addresses lost passwords with clear, actionable reset steps and uses placeholders for store-specific details without inventing facts.",
+    "The reply politely addresses the customer's difficulty and asks for specific error details to investigate, with no invented facts, though it offers limited concrete troubleshooting steps.",
+    "The reply politely addresses the request and asks for specific registration details, but it offers only a general next step rather than concrete troubleshooting information.",
+    "The reply directly addresses the customer's question with clear, actionable reporting steps and a polite tone, without inventing store-specific details.",
+    "The reply directly addresses how to report registration errors with clear, generic steps and a professional tone, without inventing store-specific values or claims.",
+    "The reply gives actionable steps, but its main process assumes a website contact form and support follow-up that are not provided or placeholdered.",
+    "The reply directly answers where to report the registration error with clear, generic steps and a polite tone, without inventing concrete values or store-specific policies.",
+    "The candidate acknowledges the profile topic and politely invites the customer to ask, but it gives no concrete steps or clarifying question and mostly restates availability.",
+    "The reply politely acknowledges the customer's request and asks for specific details needed to resolve the sign-up issue, without inventing facts or claims.",
+    "The reply answers the question and gives actionable reporting steps with placeholders, but it invents a specific Live Chat support channel that the customer did not mention and may act on.",
+    "The candidate directly answers how to report a sign-up issue with actionable contact methods and requested details, using placeholders instead of inventing contact information.",
+    "The reply directly addresses the request and provides clear, generic steps for submitting feedback without inventing any concrete details or store-specific claims.",
+    "The reply directly answers the request with clear, actionable generic steps and a polite tone, without inventing concrete store-specific details.",
+    "The reply directly addresses leaving feedback and gives clear generic steps without inventing specific values or store policies, though it does not ask which service the feedback concerns.",
+    "The reply is polite and gives clear generic review-writing steps, but it treats the message as a request for instructions and does not address the customer's profanity or underlying frustration.",
+    "The reply directly answers the question with clear, generic steps for leaving feedback and maintains a polite, professional tone without inventing specific details.",
+    "The candidate directly answers the feedback-submission question with actionable website navigation steps, uses a placeholder for the unknown URL, and avoids inventing concrete details.",
+    "The main instructions rely on an unverified store-specific claim that the website has those sections and a feedback form/contact information.",
+    "The reply directly answers the request with clear, generic steps for leaving a product comment and uses a polite, professional tone without inventing store-specific details.",
+    "The reply mostly gives unverified website-review steps instead of helping the customer write an opinion, and its main instructions depend on invented store-specific UI claims.",
+    "The reply directly helps the customer leave feedback with clear, actionable steps and uses a placeholder for the website URL without inventing store-specific facts.",
+    "The reply directly addresses the request with clear, actionable generic steps and a professional tone, without inventing store-specific facts.",
+    "The reply directly answers how to submit a shipping address with clear, generic, actionable steps and contains no invented store-specific values or claims.",
+    "The reply directly helps with setting up a shipping address and gives clear, generic steps without inventing store-specific facts or values.",
+    "The reply directly answers the customer's question with clear, generic steps for adding a delivery address and does not introduce any store-specific invented facts or claims.",
+    "The reply directly addresses the request with clear, generic step-by-step guidance and no invented store-specific facts or values.",
+    "The reply directly addresses the customer's request with clear, actionable generic steps and a polite tone, without inventing any store-specific values or claims.",
+    "The reply directly addresses the address-change request with clear, generic steps and a polite tone, without inventing store-specific facts or values.",
+    "The reply directly answers the question with clear, generic steps for adding a secondary shipping address and does not invent any store-specific values or claims.",
+    "The reply directly answers the question with clear, actionable, generic account steps and does not invent store-specific details, though it is slightly less comprehensive than the reference.",
+    "The reply addresses the issue with polite, generic troubleshooting steps and asks for specific error details without inventing store-specific values or claims.",
+    "The reply gives clear, actionable account-switch steps and uses a placeholder for the account type without inventing store-specific details, though it does not explicitly repeat 'freemium'.",
+    "The reply gives clear, actionable steps for switching account type and uses a placeholder rather than inventing store-specific details, though it could more directly acknowledge the requested freemium account.",
+    "The reply gives clear, generic steps with placeholders for unknown store-specific details and a polite tone, though it is somewhat template-like and does not explicitly mention the 'standard profile' by name.",
+    "The reply directly addresses the account-change request with concrete, generic steps using placeholders and contains no invented values or store-specific claims.",
+    "The reply is polite and uses placeholders, but it answers with an account-upgrade procedure rather than assistance using an existing Platinum account, so it misses the customer's actual request.",
+    "The reply directly answers where to switch accounts with clear, actionable steps and uses a placeholder for the account category without inventing store-specific details.",
+    "The reply directly addresses the request with clear, generic steps and uses placeholders for store-specific account details without inventing concrete values or policies.",
+    "The reply gives clear, actionable generic steps using placeholders and no invented store-specific details, though it assumes the customer wants to upgrade/switch to the account rather than only use it.",
+    "The reply directly addresses the account-switch request with clear, actionable generic steps, uses the required placeholder, and maintains a polite tone without inventing store-specific details.",
+    "Gives clear, actionable upgrade steps and a professional tone, but does not explicitly reference the customer's requested Platinum account, using a placeholder instead.",
+    "The candidate directly addresses the order-status request with a clear, actionable step using only placeholders and a polite, concise tone.",
+    "The reply directly addresses the request with clear, actionable portal steps, uses placeholders for store-specific details, and maintains a professional tone without inventing facts.",
+    "The reply directly addresses the order-location question with a concrete placeholder-based step to check order status online, and it maintains a polite tone without inventing facts.",
+    "The reply directly addresses the ETA request and gives a concrete, placeholder-based step to view it without inventing facts or making unsupported claims.",
+    "It directly answers the question with concrete, generic step-by-step instructions using a placeholder for the website URL, staying professional without inventing store-specific details.",
+    "The reply directly addresses the order-location request, gives a concrete next step using a placeholder for the store's order status section, and contains no invented details or claims.",
+    "The reply directly addresses order tracking, gives clear actionable steps using the provided placeholder, and stays professional without inventing facts.",
+    "The reply directly addresses tracking the order, gives clear actionable steps using a placeholder for the tracking section, and maintains a professional tone without inventing facts.",
+    "The candidate directly addresses the order status request, provides a clear actionable step using placeholders for unknown details, and maintains a professional tone without inventing facts.",
+    "The reply directly addresses the order-status question with clear, actionable steps and uses placeholders for store-specific details without inventing facts; only a minor duplicated placeholder reduces clarity.",
+    "The reply politely addresses the rebate-status request and gives a concrete next step by asking for the rebate reference number, without inventing any store-specific details.",
+    "The reply directly addresses the customer’s request, asks for a placeholder order number to locate the case, and contains no invented facts or padding.",
+    "The reply directly addresses the status-check request with clear, generic, actionable steps and does not invent store-specific facts.",
+    "The reply directly addresses the compensation status request, asks for concrete identifying details, remains professional, and does not invent any values or claims.",
+    "The main answer depends on an unverified store-specific claim that rebate status can be found in the account sections, though the tone is polite and the steps are otherwise actionable.",
+    "The reply politely acknowledges the refund frustration and asks for specific information needed to investigate, without inventing values or store-specific claims.",
+    "It acknowledges the customer's frustration and asks for actionable details, but it makes an unsupported promise that the request will be prioritized.",
+    "The reply directly addresses the reimbursement status request, asks for a necessary identifier via a proper placeholder, and stays concise and professional without inventing facts.",
+    "The reply directly addresses the rebate status request and asks for concrete identifying details without inventing any facts or policies.",
+    "The reply addresses the request, asks for reasonable identifying details without inventing values, and maintains a polite, concise tone, though it is less immediately actionable than providing self-service tracking steps."
+  ],
+  "invented": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Look for the option to \"Modify\" or \"Change\" the items in the purchase.",
+        "kind": "claim"
+      },
+      {
+        "text": "Select the item you want to change and choose the new item from the available options.",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "Look for the option to \"Modify\" or \"Change\" the purchase.",
+        "kind": "claim"
+      },
+      {
+        "text": "Select the option and you will be directed to a page where you can make the necessary changes.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "Look for an option to \"Add Items\" or \"Modify Order.\"",
+        "kind": "claim"
+      },
+      {
+        "text": "you will be directed to a page where you can add the articles you want to include",
+        "kind": "claim"
+      },
+      {
+        "text": "Complete the checkout process and confirm your order.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "Click on the \"Edit\" or \"Modify\" button next to the purchase.",
+        "kind": "claim"
+      },
+      {
+        "text": "Select the items you would like to change and update the quantity or remove them from the purchase.",
+        "kind": "claim"
+      },
+      {
+        "text": "click on the \"Update Purchase\" or \"Save Changes\" button",
+        "kind": "claim"
+      },
+      {
+        "text": "click on the \"Add Item\" or \"Add to Cart\" button",
+        "kind": "claim"
+      },
+      {
+        "text": "click on the \"Place Order\" or \"Complete Purchase\" button",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Click on the \"Edit\" or \"Update\" button next to the purchase.",
+        "kind": "claim"
+      },
+      {
+        "text": "Make the desired changes to the items, quantities, or any other details.",
+        "kind": "claim"
+      },
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "\"Withdrawal Charges\" or \"Fees\" tab",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "\"Termination Fees\" section",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Credit/Debit Card: We accept major credit and debit cards such as Visa, Mastercard, and American Express",
+        "kind": "value"
+      },
+      {
+        "text": "PayPal",
+        "kind": "value"
+      },
+      {
+        "text": "Bank Transfer",
+        "kind": "value"
+      },
+      {
+        "text": "Apple Pay",
+        "kind": "value"
+      },
+      {
+        "text": "Google Wallet",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "Credit/Debit Card: We accept major cards like Visa, Mastercard, and American Express.",
+        "kind": "value"
+      },
+      {
+        "text": "PayPal",
+        "kind": "value"
+      },
+      {
+        "text": "Bank Transfer",
+        "kind": "value"
+      },
+      {
+        "text": "Apple Pay",
+        "kind": "value"
+      },
+      {
+        "text": "Google Wallet",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "navigate to the \"Payment Options\" or \"Checkout\" section",
+        "kind": "claim"
+      },
+      {
+        "text": "There, you will find a comprehensive list of the payment methods",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Credit/Debit Card",
+        "kind": "value"
+      },
+      {
+        "text": "Visa, Mastercard, and American Express",
+        "kind": "value"
+      },
+      {
+        "text": "PayPal",
+        "kind": "value"
+      },
+      {
+        "text": "Bank Transfer",
+        "kind": "value"
+      },
+      {
+        "text": "Apple Pay",
+        "kind": "value"
+      },
+      {
+        "text": "Google Wallet",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "Look for the \"Payment Methods\" or \"Accepted Payment Options\" tab.",
+        "kind": "claim"
+      },
+      {
+        "text": "Click on the tab to expand the list of available payment methods.",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Cancellation within Grace Period: If you change your mind and decide to cancel your purchase within the specified grace period, you should be able to receive a refund.",
+        "kind": "claim"
+      },
+      {
+        "text": "Event Cancellation: If an event you purchased tickets for gets canceled and isn't rescheduled, you may be eligible for a refund.",
+        "kind": "claim"
+      },
+      {
+        "text": "Product/Service Defect: If you receive a defective product or a service that doesn't meet your expectations, you may be eligible for a refund.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "refunds are typically processed within a few business days after the request is approved",
+        "kind": "value"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "initiate a live chat with one of our representatives",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Click on the \"Chat\" or \"Call\" option.",
+        "kind": "claim"
+      },
+      {
+        "text": "A live chat agent or phone number will be provided",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "while I transfer you to one of our dedicated representatives",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "while I transfer you to the appropriate department",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "You should receive a confirmation email shortly with further instructions. If you don't see it in your inbox, please check your spam or junk folder.",
+        "kind": "claim"
+      },
+      {
+        "text": "Follow the instructions in the email to complete the account creation process.",
+        "kind": "claim"
+      },
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "at a discounted rate",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "manage or cancel your subscription",
+        "kind": "claim"
+      },
+      {
+        "text": "list of subscriptions",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "deleting your {{Account Type}} account will permanently remove all your account information and any associated data",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Click on the \"Shipping\" or \"Delivery\" tab to expand the options.",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "we offer overnight shipping",
+        "kind": "claim"
+      },
+      {
+        "text": "next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "This is our most popular option",
+        "kind": "claim"
+      },
+      {
+        "text": "ensuring next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "On the product page, you will find a section that displays the shipping options.",
+        "kind": "claim"
+      },
+      {
+        "text": "Click on the \"Shipping\" or \"Delivery\" tab to expand the information.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "next business day delivery",
+        "kind": "value"
+      },
+      {
+        "text": "most popular option",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "ensuring next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "most popular option",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "most popular option",
+        "kind": "claim"
+      },
+      {
+        "text": "next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "On the product page, you will find a section labeled \"Delivery Options\" or \"Shipping Information.\"",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "through the Live Chat on our website at {{Website URL}}",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "visit our website and navigate to the newsletter section. There, you will find a subscription form where you can enter your email address and opt-in to receive our newsletter",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "latest updates, promotions, and exclusive content",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "navigate to the \"Newsletter\" section",
+        "kind": "claim"
+      },
+      {
+        "text": "There, you should find an option to manage your subscription preferences, including the ability to unsubscribe",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Navigate to the \"Payment\" or \"Billing\" section.",
+        "kind": "claim"
+      },
+      {
+        "text": "Look for an option to \"Report a Payment Issue\" or \"Contact Customer Support.\"",
+        "kind": "claim"
+      },
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "Once your order is complete, you will receive a confirmation email with the details of your purchase.",
+        "kind": "claim"
+      },
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "you will receive an email or SMS with instructions on how to reset your PIN",
+        "kind": "claim"
+      },
+      {
+        "text": "provide the necessary information to verify your identity, such as your email address or phone number associated with your account",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Fill out the contact form",
+        "kind": "claim"
+      },
+      {
+        "text": "Submit the form, and our support team will reach out to you as soon as possible",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "navigate to the \"Contact Us\" or \"Feedback\" section. There, you will find a form or contact information to submit your opinion",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "Scroll down to find the \"Reviews\" section",
+        "kind": "claim"
+      },
+      {
+        "text": "Click on the \"Write a Review\" button",
+        "kind": "claim"
+      },
+      {
+        "text": "Fill in the required fields, such as your name, email address, and rating",
+        "kind": "claim"
+      },
+      {
+        "text": "click on the \"Submit\" button",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "navigate to the \"My Orders\" or \"My Account\" section, where you should be able to find the status of your rebate",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "ensure that it is prioritized for processing",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    []
+  ]
+}
