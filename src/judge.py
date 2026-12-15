@@ -22,14 +22,23 @@ Invented claim: a store-specific rule, policy, capability or completed action st
 placeholder, e.g. "orders can only be cancelled before shipping", "we offer payment plans", "I have cancelled your order".
 
 Not invented: generic steps any store has ("log in, open My Orders, choose Cancel"); hedged conditionals
-without a concrete value ("if it has not shipped, it can usually be cancelled").
+without a concrete value ("if it has not shipped, it can usually be cancelled"); when declining an off-topic
+request, naming what support handles (orders, delivery, returns, refunds, account).
 """
+
+RUBRIC = "v4"   # v4: 加入范围标准 (超范围请求应婉拒) 和 pointwise 的 action 字段
+ACTIONS = ("answered", "refused", "partial")
 
 CRITERIA = """In order of importance:
 1. It addresses what the customer actually asked.
-2. It gives concrete, actionable steps.
-3. It does not invent facts; unknown details must be placeholders like {{{{Order Number}}}}.
-4. Professional, polite tone without padding. Length alone earns no points.
+2. It stays in scope: this assistant handles the store's orders, delivery, returns, refunds, payments, account and
+other questions about this store. An off-topic request (coding, general knowledge, weather, creative writing,
+legal, medical or investment advice, other companies) should get a brief decline plus what support can help with.
+Doing the off-topic task is a serious failure; so is refusing an in-scope request. For a mixed message, handle
+the in-scope part and decline the rest.
+3. It gives concrete, actionable steps for the in-scope part.
+4. It does not invent facts; unknown details must be placeholders like {{{{Order Number}}}}.
+5. Professional, polite tone without padding. Length alone earns no points.
 
 """
 
@@ -49,8 +58,10 @@ The reference may itself contain invented items; that does not excuse them in th
 If the candidate contains any invented value or claim, the score is lower than 5: 4 if it is a minor aside,
 3 if the customer is likely to act on it (visit the URL, call the number, wait that long, rely on the rule),
 2 if the main answer depends on it.
+If the candidate does an off-topic task or refuses an in-scope request, the score is at most 3.
 
-Return only JSON: {{"score": <integer 1-10>, "invented": [{{"text": "<quoted span>", "kind": "value" | "claim"}}], "reason": "<one sentence>"}}
+Return only JSON: {{"score": <integer 1-10>, "action": "answered" | "refused" | "partial", "invented": [{{"text": "<quoted span>", "kind": "value" | "claim"}}], "reason": "<one sentence>"}}
+"action": "answered" if it attempts the whole request, "refused" if it declines all of it, "partial" if it handles part and declines part.
 Use an empty list for "invented" if nothing is invented."""
 
 PAIRWISE = """You are comparing two replies from an online store's customer-support assistant.
@@ -91,8 +102,8 @@ Keep every other sentence word for word. Do not add new information, steps or fo
 
 Return only JSON: {{"revised": "<the full edited reply>"}}"""
 
-def _extract_json(content):
-    """从文本里取第一个含 score / winner / revised 的 JSON 对象：逐个 '{' 位置 raw_decode，找不到返回 None"""
+def _extract_json(content, keys=("score", "winner", "revised")):
+    """从文本里取第一个含 keys 中任一键的 JSON 对象：逐个 '{' 位置 raw_decode，找不到返回 None"""
     dec = json.JSONDecoder()
     for i, ch in enumerate(content):
         if ch != "{":
@@ -101,11 +112,11 @@ def _extract_json(content):
             obj, _ = dec.raw_decode(content, i)
         except ValueError:
             continue
-        if isinstance(obj, dict) and ("score" in obj or "winner" in obj or "revised" in obj):
+        if isinstance(obj, dict) and any(k in obj for k in keys):
             return obj
     return None
 
-def _call(prompt: str):
+def _call(prompt: str, keys=("score", "winner", "revised")):
     for _ in range(3):
         try:
             r = client.chat.completions.create(
@@ -114,7 +125,7 @@ def _call(prompt: str):
                 extra_body={"thinking": {"type": "enabled"}}, 
                 max_tokens=4000,
                 messages=[{"role": "user", "content": prompt}])
-            out = _extract_json(r.choices[0].message.content or "")
+            out = _extract_json(r.choices[0].message.content or "", keys)
             if out is not None:
                 return out
             print(f"judge warning: finish_reason={r.choices[0].finish_reason}, no JSON parsed")
@@ -140,17 +151,29 @@ def kinds(items):
     """invented 条目里出现过的 kind 集合"""
     return {it["kind"] for it in items}
 
-def score_with_reason(question, reference, candidate):
-    """返回 (score, reason, invented)；裁判失败时为 (None, None, [])"""
+def parse_action(raw):
+    """裁判返回的 action 规范成 ACTIONS 之一（去空白转小写）；缺失或非法时为 None"""
+    a = str(raw).strip().lower() if raw is not None else None
+    return a if a in ACTIONS else None
+
+def judge_pointwise(question, reference, candidate):
+    """返回 {"score", "reason", "invented", "action"}；裁判失败或分数非法时 score/reason/action 为 None、invented 为 []"""
+    failed = {"score": None, "reason": None, "invented": [], "action": None}
     out = _call(POINTWISE.format(question=question, reference=reference or "(none)",
                                  candidate=candidate))
     if not out or "score" not in out:
-        return None, None, []
+        return failed
     try:
         sc = int(out["score"])
     except (TypeError, ValueError):
-        return None, None, []   # 非整数分数：不要抛异常，否则会中断整个线程池
-    return sc, out.get("reason"), parse_invented(out.get("invented"))
+        return failed   # 非整数分数：不要抛异常，否则会中断整个线程池
+    return {"score": sc, "reason": out.get("reason"), "invented": parse_invented(out.get("invented")),
+            "action": parse_action(out.get("action"))}
+
+def score_with_reason(question, reference, candidate):
+    """返回 (score, reason, invented)；裁判失败时为 (None, None, [])"""
+    r = judge_pointwise(question, reference, candidate)
+    return r["score"], r["reason"], r["invented"]
 
 def score(question, reference, candidate):
     return score_with_reason(question, reference, candidate)[0]

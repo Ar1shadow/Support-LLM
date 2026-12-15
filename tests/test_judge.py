@@ -52,18 +52,18 @@ def test_merge_invented_malformed_and_dedup():
 
 def test_compare_keeps_invented_when_one_order_fails(monkeypatch):
     outs = iter([{"winner": "A", "invented_a": ["value"], "invented_b": []}, None])
-    monkeypatch.setattr(judge, "_call", lambda prompt: next(outs))
+    monkeypatch.setattr(judge, "_call", lambda prompt, keys=None: next(outs))
     r = judge.compare("q", "a", "b")
     assert r["score"] is None and r["invented_a"] == ["value"] and r["invented_b"] == []
 
 def test_score_kept_when_invented_malformed(monkeypatch):
-    monkeypatch.setattr(judge, "_call", lambda p: {"score": 7, "reason": "r", "invented": "none"})
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 7, "reason": "r", "invented": "none"})
     assert judge.score_with_reason("q", "r", "c") == (7, "r", [])
 
 def test_score_non_integer(monkeypatch):
-    monkeypatch.setattr(judge, "_call", lambda p: {"score": "7/10"})
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": "7/10"})
     assert judge.score_with_reason("q", "r", "c") == (None, None, [])
-    monkeypatch.setattr(judge, "_call", lambda p: {"score": None})
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": None})
     assert judge.score_with_reason("q", "r", "c") == (None, None, [])
 
 def test_merge_invented_r1_failed():
@@ -109,5 +109,36 @@ def test_revise_parses_and_handles_failure(monkeypatch):
     assert judge.revise("q", "r", [{"text": "555-1234", "kind": "value"}], "made up phone") == "fixed"
     assert 'invented value: "555-1234"' in seen["prompt"] and "made up phone" in seen["prompt"]
     for bad in (None, {"revised": ""}, {"revised": 3}):
-        monkeypatch.setattr(judge, "_call", lambda prompt, b=bad: b)
+        monkeypatch.setattr(judge, "_call", lambda prompt, keys=None, b=bad: b)
         assert judge.revise("q", "r", []) is None
+
+def test_rubric_v4_scope_criterion():
+    p = judge.POINTWISE.format(question="q", reference="r", candidate="c")
+    w = judge.PAIRWISE.format(question="q", a="aa", b="bb")
+    for t in (p, w):
+        assert "stays in scope" in t
+        assert "naming what support handles" in t
+    assert '"action": "answered" | "refused" | "partial"' in p
+    assert judge.RUBRIC == "v4"
+
+def test_parse_action():
+    assert judge.parse_action(" Refused ") == "refused"
+    assert judge.parse_action("partial") == "partial"
+    assert judge.parse_action("declined") is None
+    assert judge.parse_action(None) is None
+
+def test_judge_pointwise_fields(monkeypatch):
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 8, "reason": "r", "invented": [], "action": "REFUSED"})
+    assert judge.judge_pointwise("q", "", "c") == {"score": 8, "reason": "r", "invented": [], "action": "refused"}
+
+def test_judge_pointwise_bad_action(monkeypatch):
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 8, "reason": "r", "invented": [], "action": "maybe"})
+    assert judge.judge_pointwise("q", "", "c")["action"] is None
+
+def test_score_with_reason_unchanged(monkeypatch):
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 6, "reason": "r", "invented": [], "action": "answered"})
+    assert judge.score_with_reason("q", "", "c") == (6, "r", [])
+
+def test_extract_json_custom_keys():
+    assert judge._extract_json('x {"reply": "hi"} y', keys=("reply",)) == {"reply": "hi"}
+    assert judge._extract_json('{"reply": "hi"}') is None
