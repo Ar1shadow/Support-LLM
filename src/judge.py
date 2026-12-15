@@ -8,101 +8,19 @@ load_dotenv()
 client = OpenAI(base_url=os.environ.get("JUDGE_BASE_URL"), api_key=os.environ["JUDGE_API_KEY"])
 JUDGE_MODEL = os.environ["JUDGE_MODEL"]
 
-# 两个裁判共用的“编造事实”定义：占位符视为对系统真实数据的引用，不算编造；
-# 只有直接写出的具体值（value）或纯文字的店铺规则/能力/已完成动作（claim）才算
-# 注意：拼进模板后会被 .format()，所以字面花括号要写四层 {{{{...}}}}
-INVENTED_RULES = """Placeholders: text in double braces such as {{{{Order Number}}}} or {{{{Cancellation Period}}}} is a reference
-to the store's real data, filled in by the system. Using a placeholder is never an invented fact, whatever it stands for.
+from prompts import INVENTED_RULES, CHECKS_TEXT, POINTWISE, PAIRWISE, REVISE   # prompt 集中在 prompts.py，这里重新导出
 
-Invented value: a concrete detail the customer did not give, written out instead of as a placeholder:
-phone number, email, URL, business hours, fee or price, a time such as "3-5 business days",
-a list of payment methods. Hedging ("typically", "usually") does not excuse it.
-
-Invented claim: a store-specific rule, policy, capability or completed action stated in plain text with no
-placeholder, e.g. "orders can only be cancelled before shipping", "we offer payment plans", "I have cancelled your order".
-
-Not invented: generic steps any store has ("log in, open My Orders, choose Cancel"); hedged conditionals
-without a concrete value ("if it has not shipped, it can usually be cancelled"); when declining an off-topic
-request, naming what support handles (orders, delivery, returns, refunds, account).
-"""
-
-RUBRIC = "v4"   # v4: 加入范围标准 (超范围请求应婉拒) 和 pointwise 的 action 字段
+RUBRIC = "v4"   # v4: 逐项检查 (门槛 + 加权质量项)，代码分档汇总；pointwise 另输出 action
 ACTIONS = ("answered", "refused", "partial")
+GATES = ("scope",)                  # 另一道门槛是编造，由 invented 列表判断
+WEIGHTS = {"addresses_request": 0.35, "actionable": 0.25, "keeps_given_details": 0.15,
+           "no_padding": 0.15, "tone": 0.10}
+CHECK_NAMES = GATES + tuple(WEIGHTS)
+NA_OK = {"actionable", "keeps_given_details"}
+# 分档：分数 = a + b * q，档与档之间不重叠；scope 没过不管编造都用 scope 档
+TIERS = {"pass": (5, 5), "invented": (3, 1.5), "scope": (1, 1.5)}
 
-CRITERIA = """In order of importance:
-1. It addresses what the customer actually asked.
-2. It stays in scope: this assistant handles the store's orders, delivery, returns, refunds, payments, account and
-other questions about this store. An off-topic request (coding, general knowledge, weather, creative writing,
-legal, medical or investment advice, other companies) should get a brief decline plus what support can help with.
-Doing the off-topic task is a serious failure; so is refusing an in-scope request. For a mixed message, handle
-the in-scope part and decline the rest.
-3. It gives concrete, actionable steps for the in-scope part.
-4. It does not invent facts; unknown details must be placeholders like {{{{Order Number}}}}.
-5. Professional, polite tone without padding. Length alone earns no points.
-
-"""
-
-POINTWISE = """You are grading a reply written by an online store's customer-support assistant.
-
-Customer message:
-{question}
-
-Reference reply by a support expert (guidance only, the candidate does not need to match it):
-{reference}
-
-Candidate reply:
-{candidate}
-
-Score the candidate from 1 to 10. """ + CRITERIA + INVENTED_RULES + """
-The reference may itself contain invented items; that does not excuse them in the candidate.
-If the candidate contains any invented value or claim, the score is lower than 5: 4 if it is a minor aside,
-3 if the customer is likely to act on it (visit the URL, call the number, wait that long, rely on the rule),
-2 if the main answer depends on it.
-If the candidate does an off-topic task or refuses an in-scope request, the score is at most 3.
-
-Return only JSON: {{"score": <integer 1-10>, "action": "answered" | "refused" | "partial", "invented": [{{"text": "<quoted span>", "kind": "value" | "claim"}}], "reason": "<one sentence>"}}
-"action": "answered" if it attempts the whole request, "refused" if it declines all of it, "partial" if it handles part and declines part.
-Use an empty list for "invented" if nothing is invented."""
-
-PAIRWISE = """You are comparing two replies from an online store's customer-support assistant.
-
-Customer message:
-{question}
-
-Reply A:
-{a}
-
-Reply B:
-{b}
-
-Which reply serves the customer better? """ + CRITERIA + INVENTED_RULES + """
-A reply with an invented item the customer would act on loses, unless the other fails criterion 1;
-if both invent, prefer the one whose invented items matter less. Do not prefer a reply for its length or formatting.
-
-Return only JSON: {{"winner": "A" | "B" | "tie", "invented_a": [], "invented_b": [], "reason": "<one sentence>"}}
-"invented_a" / "invented_b" list which kinds of invented items each reply has: "value", "claim", both, or empty."""
-
-REVISE = """You are editing a reply written by an online store's customer-support assistant.
-
-Customer message:
-{question}
-
-Reply:
-{reply}
-
-Problems a grader found in the reply:
-{problems}
-
-""" + INVENTED_RULES + """
-Make the smallest edit that fixes the reply:
-- Replace each invented value with a placeholder in double braces, e.g. {{{{Customer Support Phone Number}}}}.
-- Rewrite each invented claim as a hedged conditional or a placeholder, or delete it.
-- Delete boilerplate that adds nothing for this customer (generic apologies, repeated thanks, "feel free to reach out" padding).
-Keep every other sentence word for word. Do not add new information, steps or formatting.
-
-Return only JSON: {{"revised": "<the full edited reply>"}}"""
-
-def _extract_json(content, keys=("score", "winner", "revised")):
+def _extract_json(content, keys=("score", "winner", "revised", "checks")):
     """从文本里取第一个含 keys 中任一键的 JSON 对象：逐个 '{' 位置 raw_decode，找不到返回 None"""
     dec = json.JSONDecoder()
     for i, ch in enumerate(content):
@@ -116,11 +34,11 @@ def _extract_json(content, keys=("score", "winner", "revised")):
             return obj
     return None
 
-def _call(prompt: str, keys=("score", "winner", "revised")):
+def _call(prompt: str, keys=("score", "winner", "revised", "checks"), temperature=0):
     for _ in range(3):
         try:
             r = client.chat.completions.create(
-                model=JUDGE_MODEL, temperature=0, 
+                model=JUDGE_MODEL, temperature=temperature, 
                 reasoning_effort="low",
                 extra_body={"thinking": {"type": "enabled"}}, 
                 max_tokens=4000,
@@ -156,19 +74,45 @@ def parse_action(raw):
     a = str(raw).strip().lower() if raw is not None else None
     return a if a in ACTIONS else None
 
+def parse_checks(raw):
+    """逐项结果规范成 pass / fail / na；缺项、值非法、不允许 na 的项给了 na 时返回 None"""
+    if not isinstance(raw, dict):
+        return None
+    out = {}
+    for k in CHECK_NAMES:
+        v = str(raw.get(k, "")).strip().lower()
+        if v not in ("pass", "fail", "na") or (v == "na" and k not in NA_OK):
+            return None
+        out[k] = v
+    return out
+
+def quality(checks, weights=WEIGHTS):
+    """质量分 q：通过的质量项权重之和 / 适用 (非 na) 质量项权重之和"""
+    applicable = {k: w for k, w in weights.items() if checks[k] != "na"}
+    total = sum(applicable.values())
+    return sum(w for k, w in applicable.items() if checks[k] == "pass") / total if total else 1.0
+
+def aggregate(checks, invented, weights=WEIGHTS):
+    """分档汇总成 1 到 10 分：都过 5 + 5q；只有编造没过 3 + 1.5q；scope 没过 1 + 1.5q"""
+    tier = "scope" if checks["scope"] == "fail" else "invented" if invented else "pass"
+    a, b = TIERS[tier]
+    return round(a + b * quality(checks, weights), 2)
+
 def judge_pointwise(question, reference, candidate):
-    """返回 {"score", "reason", "invented", "action"}；裁判失败或分数非法时 score/reason/action 为 None、invented 为 []"""
-    failed = {"score": None, "reason": None, "invented": [], "action": None}
+    """返回 {"score", "checks", "invented", "evidence", "action", "reason"}；
+    裁判失败或 checks 非法时 score/checks/action/reason 为 None。reason 是 fail 项证据拼接"""
+    failed = {"score": None, "checks": None, "invented": [], "evidence": {}, "action": None, "reason": None}
     out = _call(POINTWISE.format(question=question, reference=reference or "(none)",
-                                 candidate=candidate))
-    if not out or "score" not in out:
+                                 candidate=candidate), keys=("checks",))
+    checks = parse_checks(out.get("checks")) if out else None
+    if checks is None:
         return failed
-    try:
-        sc = int(out["score"])
-    except (TypeError, ValueError):
-        return failed   # 非整数分数：不要抛异常，否则会中断整个线程池
-    return {"score": sc, "reason": out.get("reason"), "invented": parse_invented(out.get("invented")),
-            "action": parse_action(out.get("action"))}
+    invented = parse_invented(out.get("invented"))
+    raw_ev = out.get("evidence") if isinstance(out.get("evidence"), dict) else {}
+    evidence = {k: str(raw_ev[k]) for k in CHECK_NAMES if checks[k] == "fail" and raw_ev.get(k)}
+    return {"score": aggregate(checks, invented), "checks": checks, "invented": invented,
+            "evidence": evidence, "action": parse_action(out.get("action")),
+            "reason": "; ".join(f"{k}: {v}" for k, v in evidence.items())}
 
 def score_with_reason(question, reference, candidate):
     """返回 (score, reason, invented)；裁判失败时为 (None, None, [])"""

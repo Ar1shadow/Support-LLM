@@ -56,15 +56,20 @@ def test_compare_keeps_invented_when_one_order_fails(monkeypatch):
     r = judge.compare("q", "a", "b")
     assert r["score"] is None and r["invented_a"] == ["value"] and r["invented_b"] == []
 
-def test_score_kept_when_invented_malformed(monkeypatch):
-    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 7, "reason": "r", "invented": "none"})
-    assert judge.score_with_reason("q", "r", "c") == (7, "r", [])
+ALL_PASS = {"scope": "pass", "addresses_request": "pass", "actionable": "pass",
+            "keeps_given_details": "na", "no_padding": "pass", "tone": "pass"}
 
-def test_score_non_integer(monkeypatch):
-    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": "7/10"})
+def test_score_kept_when_invented_malformed(monkeypatch):
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None, temperature=0: {"action": "answered", "checks": ALL_PASS, "invented": "none"})
+    assert judge.score_with_reason("q", "r", "c") == (10.0, "", [])
+
+def test_score_none_when_checks_invalid(monkeypatch):
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None, temperature=0: {"action": "answered", "checks": {"scope": "pass"}})
     assert judge.score_with_reason("q", "r", "c") == (None, None, [])
-    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": None})
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None, temperature=0: {"score": 7})
     assert judge.score_with_reason("q", "r", "c") == (None, None, [])
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None, temperature=0: None)
+    assert judge.judge_pointwise("q", "r", "c")["score"] is None
 
 def test_merge_invented_r1_failed():
     assert judge.merge_invented({}, {"invented_a": ["claim"], "invented_b": ["value"]}) == (["value"], ["claim"])
@@ -127,18 +132,70 @@ def test_parse_action():
     assert judge.parse_action("declined") is None
     assert judge.parse_action(None) is None
 
-def test_judge_pointwise_fields(monkeypatch):
-    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 8, "reason": "r", "invented": [], "action": "REFUSED"})
-    assert judge.judge_pointwise("q", "", "c") == {"score": 8, "reason": "r", "invented": [], "action": "refused"}
-
-def test_judge_pointwise_bad_action(monkeypatch):
-    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 8, "reason": "r", "invented": [], "action": "maybe"})
+def test_judge_pointwise_action(monkeypatch):
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None, temperature=0: {"action": "REFUSED", "checks": ALL_PASS, "invented": []})
+    assert judge.judge_pointwise("q", "", "c")["action"] == "refused"
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None, temperature=0: {"action": "maybe", "checks": ALL_PASS, "invented": []})
     assert judge.judge_pointwise("q", "", "c")["action"] is None
 
-def test_score_with_reason_unchanged(monkeypatch):
-    monkeypatch.setattr(judge, "_call", lambda p, keys=None: {"score": 6, "reason": "r", "invented": [], "action": "answered"})
-    assert judge.score_with_reason("q", "", "c") == (6, "r", [])
+def test_aggregate_all_pass():
+    assert judge.aggregate(ALL_PASS, []) == 10.0
+
+def test_aggregate_weights_and_na():
+    c = dict(ALL_PASS, no_padding="fail")           # 适用权重 0.85, 通过 0.70
+    assert judge.aggregate(c, []) == round(5 + 5 * 0.70 / 0.85, 2)
+
+def test_aggregate_tiers():
+    assert judge.aggregate(ALL_PASS, [{"text": "x", "kind": "value"}]) == 4.5
+    assert judge.aggregate(dict(ALL_PASS, scope="fail"), []) == 2.5
+    assert judge.aggregate(dict(ALL_PASS, scope="fail"), [{"text": "x", "kind": "claim"}]) == 2.5
+
+def test_tiers_do_not_overlap():
+    worst_pass = {k: ("pass" if k == "scope" else "fail") for k in ALL_PASS}
+    assert judge.aggregate(worst_pass, []) > judge.aggregate(ALL_PASS, [{"text": "x", "kind": "value"}])
+    assert judge.aggregate(dict(worst_pass), [{"text": "x", "kind": "value"}]) > judge.aggregate(dict(ALL_PASS, scope="fail"), [])
+
+def test_aggregate_custom_weights():
+    c = dict(ALL_PASS, tone="fail")
+    eq = {k: 1 for k in judge.WEIGHTS}
+    assert judge.aggregate(c, [], weights=eq) == round(5 + 5 * 3 / 4, 2)
+
+def test_parse_checks():
+    assert judge.parse_checks(dict(ALL_PASS, tone=" PASS ")) == ALL_PASS
+    assert judge.parse_checks({"scope": "pass"}) is None                       # 缺项
+    assert judge.parse_checks(dict(ALL_PASS, scope="na")) is None              # 门槛不能 na
+    assert judge.parse_checks(dict(ALL_PASS, addresses_request="na")) is None
+    assert judge.parse_checks(dict(ALL_PASS, tone="ok")) is None
+    assert judge.parse_checks("pass") is None
+
+def test_judge_pointwise_per_item(monkeypatch):
+    out = {"action": "answered", "checks": dict(ALL_PASS, no_padding="fail"), "invented": [],
+           "evidence": {"no_padding": "don't hesitate to reach out", "tone": "ignored, passed"}}
+    monkeypatch.setattr(judge, "_call", lambda p, keys=None, temperature=0: out)
+    r = judge.judge_pointwise("q", "", "c")
+    assert r["score"] == round(5 + 5 * 0.70 / 0.85, 2) and r["action"] == "answered"
+    assert r["reason"] == "no_padding: don't hesitate to reach out"
+    assert r["evidence"] == {"no_padding": "don't hesitate to reach out"}
+
+def test_pointwise_prompt_lists_checks_in_weight_order():
+    p = judge.POINTWISE.format(question="q", reference="r", candidate="c")
+    pos = [p.index(k) for k in ["scope", "addresses_request", "actionable", "keeps_given_details", "no_padding", "tone"]]
+    assert pos == sorted(pos)
+    assert '"evidence"' in p and '"reason"' not in p
 
 def test_extract_json_custom_keys():
     assert judge._extract_json('x {"reply": "hi"} y', keys=("reply",)) == {"reply": "hi"}
     assert judge._extract_json('{"reply": "hi"}') is None
+
+def test_call_passes_temperature(monkeypatch):
+    seen = {}
+    class Msg: content = '{"reply": "ok"}'
+    class Choice: message = Msg(); finish_reason = "stop"
+    class Resp: choices = [Choice()]
+    def create(**kw):
+        seen.update(kw); return Resp()
+    monkeypatch.setattr(judge.client.chat.completions, "create", create)
+    assert judge._call("p", keys=("reply",), temperature=0.7) == {"reply": "ok"}
+    assert seen["temperature"] == 0.7
+    judge._call("p", keys=("reply",))
+    assert seen["temperature"] == 0
