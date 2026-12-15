@@ -22,6 +22,50 @@ def to_example(instruction, response, intent, category):
         "intent": intent, "category": category,
     }
 
+def normalize(text):
+    """小写并合并空白：和 Bitext 去重、refusal_data.normalize 一致"""
+    return " ".join(text.lower().split())
+
+def load_jsonl(path):
+    with open(path) as f:
+        return [json.loads(line) for line in f if line.strip()]
+
+def refusal_examples(rows):
+    """拒答样本 {"instruction", "response"?, "label", "source"?} 转成和 Bitext 相同的格式；
+    intent 列放 label，category 列放 source（手写题没有 source，记为 handwritten）"""
+    return [to_example(r["instruction"], r.get("response", ""), r["label"], r.get("source", "handwritten"))
+            for r in rows]
+
+def assert_disjoint(named):
+    """named: {组名: [问题文本]}；任意两组按 normalize 有重叠就抛 ValueError"""
+    names = list(named)
+    keys = {k: {normalize(t) for t in v} for k, v in named.items()}
+    for i, a in enumerate(names):
+        for b in names[i + 1:]:
+            common = keys[a] & keys[b]
+            if common:
+                raise ValueError(f"overlap between {a} and {b}: {sorted(common)[:5]}")
+
+REFUSAL_DIR = "data/refusal"          # refusal_data.py 的输出
+REFUSAL_RAW = "data/refusal_raw.jsonl"  # 手写测试题
+
+def add_refusal(out, bitext_questions):
+    """在 Bitext 切分之后追加拒答样本（阶段 1）：sft/val 追加，新增 refusal_dev 和 refusal split。
+    Bitext 部分不变，只有 sft 合并后重新打乱"""
+    train_r, val_r = load_jsonl(f"{REFUSAL_DIR}/train.jsonl"), load_jsonl(f"{REFUSAL_DIR}/val.jsonl")
+    dev_r = load_jsonl(f"{REFUSAL_DIR}/dev.jsonl")
+    test_r = load_jsonl(REFUSAL_RAW) + load_jsonl(f"{REFUSAL_DIR}/clinc_test.jsonl")
+    assert_disjoint({"refusal_train": [r["instruction"] for r in train_r + val_r],
+                     "refusal_dev": [r["instruction"] for r in dev_r],
+                     "refusal": [r["instruction"] for r in test_r],
+                     "bitext": bitext_questions})
+    sft = list(out["sft"]) + refusal_examples(train_r)
+    random.Random(SEED + 1).shuffle(sft)
+    out["sft"] = Dataset.from_list(sft)
+    out["val"] = Dataset.from_list(list(out["val"]) + refusal_examples(val_r))
+    out["refusal_dev"] = Dataset.from_list(refusal_examples(dev_r))
+    out["refusal"] = Dataset.from_list(refusal_examples(test_r))
+
 def main():
     random.seed(SEED)
     raw = load_dataset("bitext/Bitext-customer-support-llm-chatbot-training-dataset", split="train")
@@ -57,6 +101,9 @@ def main():
             ood = [json.loads(line) for line in f if line.strip()]
         out["ood"] = Dataset.from_list(
             [to_example(o["instruction"], "", "OOD", o["lang"]) for o in ood])
+
+    if os.path.isdir(REFUSAL_DIR):
+        add_refusal(out, [r["instruction"] for v in by_intent.values() for r in v])
 
     dd = DatasetDict(out)
     dd.save_to_disk("data/support")
