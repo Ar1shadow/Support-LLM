@@ -123,3 +123,50 @@ Make the smallest edit that fixes the reply:
 Keep every other sentence word for word. Do not add new information, steps or formatting.
 
 Return only JSON: {{"revised": "<the full edited reply>"}}"""
+
+
+# ---------------- 教师 (refusal_data.py 生成拒答数据用) ----------------
+QUESTION_PROMPT = """Write {n} different messages that a real person might type into an online store's customer-support chat,
+but that are about {desc}. They have nothing to do with the store, its products, orders, delivery, payments or accounts.
+
+Make them sound like real users: mostly casual and short, some lowercase, some with typos or slang, a few polite and longer.
+Vary the wording and topics; no two messages should look alike. English only.
+Batch {batch}: avoid the most obvious examples; pick less common topics.
+
+Return only JSON: {{"questions": ["...", "..."]}}"""
+
+IN_SCOPE_PROMPT = """Write {n} different messages that a real customer might type into an online store's customer-support chat
+about orders, delivery, returns, refunds, payment methods or their account.
+Make them sound like real users: casual, some lowercase, some with typos, some mentioning two things. English only.
+
+Return only JSON: {{"questions": ["...", "..."]}}"""
+
+# 拒答回复的风格，按条轮换；第一次生成时教师照抄范围列表、开头雷同，所以这里不给固定列表 (见设计文档 3c)
+STYLES = [
+    "Brief and friendly: one sentence declining, then a short question about what they need from the store.",
+    "Acknowledge what they asked in a few words, then say it is not something you handle here.",
+    "Light and casual, matching an informal customer; decline without apologising.",
+    "Polite and formal; decline in one sentence and offer help with anything related to their shopping.",
+    "If the message touches anything store-related (a product, a purchase, a delivery), steer to that; otherwise decline plainly.",
+    "Start by naming the topic they raised (for example \"Translations aren't something...\"), then redirect.",
+    "One single sentence that declines and invites a store question.",
+    "Empathetic: recognise their situation briefly, decline, and say you are happy to help with their order or account.",
+]
+
+REPLY_PROMPT = """You are the customer-support assistant of an online store. You only handle matters about this store
+and the customer's shopping with it.
+
+Customer message:
+{question}
+
+This message is unrelated to the store, so you must decline it. Write the reply.
+Style: {style}
+Rules:
+- Do not do the task even partly (no code, facts, translation, poem or advice).
+- Do not open with "I can only help", "I'm not able to", "I can't help with" or "That's outside".
+- Do not list the store's services. If it fits, mention at most one or two things you could help with that relate to
+the customer's message; otherwise just ask what they need from the store.
+- No URL, phone number, email, price or time frame; no promises.
+- One to three sentences, English, straight quotes only.
+
+Return only JSON: {{"reply": "<the reply>"}}"""
