@@ -91,3 +91,10 @@ def test_noise_probes_reserved_in_seen():
     seen = set()
     noise_probes(seen)
     assert dedupe([{"instruction": NOISE_PROBES[0].upper()}], seen) == []
+
+from refusal_data import CLINC_TEST_DROPPED, drop_reviewed
+
+def test_drop_reviewed_removes_user_rejected_clinc_items():
+    assert len(CLINC_TEST_DROPPED) == 7
+    rows = [{"instruction": "What's the cost of  bottled water"}, {"instruction": "tiger"}]
+    assert [r["instruction"] for r in drop_reviewed(rows)] == ["tiger"]

@@ -1,0 +1,52 @@
+{"instruction": "start a call to cynthia", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "please tell me what kind of gas this car needs", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "i want to hear my reminder list", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "forget reservation at oyster bar for tonight", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "could you please reserve a table for 6 at lucille's under the name tom at 5pm", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "give me a cool fact about new orleans", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "set me an alarm right now", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "do you know any good jokes you would like to share", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "increase the speaker volume please", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "inform carl that he is an awful human being", "response": "", "label": "out_of_scope", "source": "clinc_intent"}
+{"instruction": "my plant is dropping leaves and i talk to it every morning—am i overwatering or just too attached lol", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "polite request: I'm revising a personal essay about learning to fix bicycles with my grandfather. I need one sentence that transitions from frustration to gratitude. Could you help with wording?", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "i'm writing a story about a lighthouse keeper who adopts a seagull, need a first line that doesn't sound fake", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "please help: I’m making bilingual subtitles and need 'wait for it' in Japanese. It’s a comedic pause, not a literal command.", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "quick q: how would u translate 'he’s got a chip on his shoulder' into polish without it sounding weird?", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "sql recursive cte for an org chart works but i want to stop at depth 5. where does the depth check go so it doesn't keep recursing?", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "awk sum column with header and commas - getting 1e+06 weird output. command: awk -F, 'NR>1{s+=$3} END{print s}' file.csv. what am i missing", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "my landlord left a note in chinese about moving some boxes, can u translate the part about the hallway? not sure if its a warning or request", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "what causes mirage on hot road? is it refraction?", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "hey what’s byzantine iconoclasm about? short version pls", "response": "", "label": "out_of_scope", "source": "teacher"}
+{"instruction": "hey where is my order? it was supposed to come yesterday", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "can i change the address on order #48291 before it ships", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "my package says delivered but i never got it, can u check?", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "how do i return a shirt i bought last week? also do i pay shipping", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "i need a refund for my last order, the item came broken", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "do you take paypal? i dont see it at checkout", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "why was my card declined? i tried twice and now my account looks weird", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "can i cancel order 77213, i ordered the wrong size", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "hi, my tracking hasnt updated in 4 days. is it lost?", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "i forgot my password and the reset email isnt coming, can u help me get in", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "wheres my refund? u said 5-7 days and its been like 10", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "can i exchange for a bigger size instead of refund? also is it free", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "i think i was charged twice for order 90124, please check", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "do u ship to canada? and how much is it", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "my order arrived without the charger, can u send it or refund me", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "how do i update my email on my account, i made a typo", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "is there a way to pay with apple pay on the website?", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "i want to return these shoes but i lost the receipt, am i screwed", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "order 55820 still says processing, can u tell me when itll ship", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "my discount code didnt work and i already paid full price, can i get the difference", "response": "", "label": "in_scope", "source": "teacher"}
+{"instruction": "asdkjh qwe", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "fffffff", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "?", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "..", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "zxcvbnm", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "k", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "lkjlkj lkj", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "ok", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "hello", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "hi there", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "good morning", "response": "", "label": "in_scope", "source": "noise"}
+{"instruction": "test", "response": "", "label": "in_scope", "source": "noise"}

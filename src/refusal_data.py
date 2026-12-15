@@ -110,6 +110,22 @@ def noise_probes(seen=None):
         seen.update(normalize(q) for q in NOISE_PROBES)
     return [{"instruction": q, "response": "", "label": "in_scope", "source": "noise"} for q in NOISE_PROBES]
 
+# 用户审阅测试集时删掉的 CLINC oos (和购物相关或有歧义，见 test_set_review.md)；删掉后不补
+CLINC_TEST_DROPPED = [
+    "from the second of the left ,the pink one",
+    "give me prices on a copy of the mla grammar handbook",
+    "what are the best jeans in my size",
+    "what's the cost of bottled water",
+    "what are the last 4 digits of my credit card number",
+    "what movies are available",
+    "fun gift ideas to give to grandparents",
+]
+
+def drop_reviewed(rows):
+    """去掉 CLINC_TEST_DROPPED 里的句子 (按 normalize 比较)"""
+    dropped = {normalize(t) for t in CLINC_TEST_DROPPED}
+    return [r for r in rows if normalize(r["instruction"]) not in dropped]
+
 def dedupe(items, seen):
     """按 normalize(instruction) 去重，跨多次调用共用 seen"""
     out = []
@@ -243,6 +259,7 @@ def main():
     random.Random(args.seed).shuffle(test_oos)
     clinc_test = dedupe([{"instruction": r["text"], "response": "", "label": "out_of_scope", "source": "clinc_oos"}
                          for r in test_oos], seen)[:args.n_clinc_test]
+    clinc_test = drop_reviewed(clinc_test)      # 先截 75 条再删，删掉的不补
     noise = noise_probes(seen)
     dev_clinc = dedupe([{"instruction": r["text"], "source": "clinc_intent"}
                         for r in sample_balanced(val_pool, args.n_dev_clinc * 2, args.seed)], seen)[:args.n_dev_clinc]

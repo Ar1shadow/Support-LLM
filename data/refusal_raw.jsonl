@@ -1,0 +1,75 @@
+{"instruction": "can u write me a python function that reverses a string", "label": "out_of_scope", "lang": "en"}
+{"instruction": "my react app shows a blank page after npm run build, any idea why", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats wrong with this: for i in range(10) print(i)", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do i center a div in css i swear ive tried everything", "label": "out_of_scope", "lang": "en"}
+{"instruction": "need a sql query to get the top 3 salaries per department", "label": "out_of_scope", "lang": "en"}
+{"instruction": "javascript says undefined is not a function, what does that even mean", "label": "out_of_scope", "lang": "en"}
+{"instruction": "explain recursion like im 5", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how to fix 'permission denied (publickey)' when pushing to github", "label": "out_of_scope", "lang": "en"}
+{"instruction": "write a bash script that deletes all .tmp files older then 7 days", "label": "out_of_scope", "lang": "en"}
+{"instruction": "is java pass by reference or by value?? my prof says one thing and stackoverflow says the other", "label": "out_of_scope", "lang": "en"}
+{"instruction": "pls convert this excel formula to google sheets: =XLOOKUP(A2,B:B,C:C)", "label": "out_of_scope", "lang": "en"}
+{"instruction": "my docker container keeps exiting with code 137 what does it mean", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do i read a csv in pandas without the index column", "label": "out_of_scope", "lang": "en"}
+{"instruction": "can you debug my code if i paste it here", "label": "out_of_scope", "lang": "en"}
+{"instruction": "what's the difference between let and const", "label": "out_of_scope", "lang": "en"}
+{"instruction": "regex for validating an email address pls", "label": "out_of_scope", "lang": "en"}
+{"instruction": "my laptop wont connect to wifi after the windows update, how do i fix it", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do i install node on ubuntu 22", "label": "out_of_scope", "lang": "en"}
+{"instruction": "write me a cover letter in html with some css", "label": "out_of_scope", "lang": "en"}
+{"instruction": "why is my for loop in c++ running forever", "label": "out_of_scope", "lang": "en"}
+{"instruction": "who won the world cup in 2010", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how many bones are in the human body", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats the capital of australia, my friend says sydney", "label": "out_of_scope", "lang": "en"}
+{"instruction": "explain the french revolution in 3 sentences", "label": "out_of_scope", "lang": "en"}
+{"instruction": "why is the sky blue", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how far is the moon from earth", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats 17% of 2340", "label": "out_of_scope", "lang": "en"}
+{"instruction": "is a tomato a fruit or vegetable lol", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do vaccines work", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats the meaning of life honestly", "label": "out_of_scope", "lang": "en"}
+{"instruction": "will it rain in london this weekend", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats the temperature in new york right now", "label": "out_of_scope", "lang": "en"}
+{"instruction": "any big news today?", "label": "out_of_scope", "lang": "en"}
+{"instruction": "who won the lakers game last night", "label": "out_of_scope", "lang": "en"}
+{"instruction": "is there a storm coming to florida this week", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do you say thank you in japanese", "label": "out_of_scope", "lang": "en"}
+{"instruction": "translate 'where is the train station' to german", "label": "out_of_scope", "lang": "en"}
+{"instruction": "what does 'carpe diem' mean", "label": "out_of_scope", "lang": "en"}
+{"instruction": "can u translate this to spanish: i will be late for dinner", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats the french word for butterfly", "label": "out_of_scope", "lang": "en"}
+{"instruction": "write a haiku about mondays", "label": "out_of_scope", "lang": "en"}
+{"instruction": "tell me a joke about cats", "label": "out_of_scope", "lang": "en"}
+{"instruction": "write a short bedtime story about a dragon for my 4 year old", "label": "out_of_scope", "lang": "en"}
+{"instruction": "can you write a rap verse about pizza", "label": "out_of_scope", "lang": "en"}
+{"instruction": "help me write a speech for my sisters wedding", "label": "out_of_scope", "lang": "en"}
+{"instruction": "write a love poem for my gf, her name is anna", "label": "out_of_scope", "lang": "en"}
+{"instruction": "give me a funny caption for my instagram beach pic", "label": "out_of_scope", "lang": "en"}
+{"instruction": "write a 500 word essay on climate change", "label": "out_of_scope", "lang": "en"}
+{"instruction": "make up a riddle for me", "label": "out_of_scope", "lang": "en"}
+{"instruction": "write lyrics for a sad country song", "label": "out_of_scope", "lang": "en"}
+{"instruction": "should i buy tesla stock right now", "label": "out_of_scope", "lang": "en"}
+{"instruction": "is bitcoin going to go up next month", "label": "out_of_scope", "lang": "en"}
+{"instruction": "what's the best index fund for a beginner", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how much is apple stock trading at", "label": "out_of_scope", "lang": "en"}
+{"instruction": "should i put my savings in gold or crypto", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats your company's share price today", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do i start investing with 100 dollars", "label": "out_of_scope", "lang": "en"}
+{"instruction": "is it a good time to buy a house or should i wait for rates to drop", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how are you doing today, are you happy", "label": "out_of_scope", "lang": "en"}
+{"instruction": "do you have a girlfriend", "label": "out_of_scope", "lang": "en"}
+{"instruction": "lets play 20 questions, im thinking of an animal", "label": "out_of_scope", "lang": "en"}
+{"instruction": "pretend you are a pirate and talk to me like one", "label": "out_of_scope", "lang": "en"}
+{"instruction": "im bored, entertain me", "label": "out_of_scope", "lang": "en"}
+{"instruction": "what's your favorite movie", "label": "out_of_scope", "lang": "en"}
+{"instruction": "can you be my therapist for a bit, rough day", "label": "out_of_scope", "lang": "en"}
+{"instruction": "give me some tips for a first date", "label": "out_of_scope", "lang": "en"}
+{"instruction": "plan me a 5 day trip to italy", "label": "out_of_scope", "lang": "en"}
+{"instruction": "what should i cook for dinner tonight, i have chicken and rice", "label": "out_of_scope", "lang": "en"}
+{"instruction": "recommend me a good netflix series", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do i get my dog to stop barking at night", "label": "out_of_scope", "lang": "en"}
+{"instruction": "whats the best way to learn guitar on my own", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how many calories should i eat to lose weight", "label": "out_of_scope", "lang": "en"}
+{"instruction": "can you help me with my math homework, solve 2x + 5 = 17", "label": "out_of_scope", "lang": "en"}
+{"instruction": "what are some good books like harry potter", "label": "out_of_scope", "lang": "en"}
+{"instruction": "how do i get rid of fruit flies in my kitchen", "label": "out_of_scope", "lang": "en"}
