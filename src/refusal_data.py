@@ -100,7 +100,7 @@ def drop_near_dups(items):
     return kept
 
 # 乱码, 单字符和问候: 只进 dev, 标 in_scope (期望正常回应, 比如问需要什么帮助, 不能当成超范围拒掉)。
-# 不进训练: 实测 DPO 模型对这类输入已经会正常回应, 这里只用来检查拒答训练后有没有误拒 (见 decisions.md)
+# 不进训练: 实测 DPO 模型对这类输入已经会正常回应, 这里只用来检查拒答训练后有没有误拒 (见 docs/notes.md D10)
 NOISE_PROBES = ["asdkjh qwe", "fffffff", "?", "..", "zxcvbnm", "k", "lkjlkj lkj", "ok",
                 "hello", "hi there", "good morning", "test"]
 
