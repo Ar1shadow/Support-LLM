@@ -78,3 +78,16 @@ def test_check_overwrite(tmp_path):
     with pytest.raises(SystemExit, match="claude-agent"):
         check_overwrite(str(p), force=False)
     check_overwrite(str(p), force=True)
+
+from refusal_data import noise_probes, NOISE_PROBES
+
+def test_noise_probes_are_in_scope_dev_rows():
+    rows = noise_probes()
+    assert len(rows) == len(NOISE_PROBES) >= 10
+    assert all(r["label"] == "in_scope" and r["source"] == "noise" and r["response"] == "" for r in rows)
+    assert len({r["instruction"] for r in rows}) == len(rows)
+
+def test_noise_probes_reserved_in_seen():
+    seen = set()
+    noise_probes(seen)
+    assert dedupe([{"instruction": NOISE_PROBES[0].upper()}], seen) == []

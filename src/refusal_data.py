@@ -99,6 +99,17 @@ def drop_near_dups(items):
             kept.append(it)
     return kept
 
+# 乱码, 单字符和问候: 只进 dev, 标 in_scope (期望正常回应, 比如问需要什么帮助, 不能当成超范围拒掉)。
+# 不进训练: 实测 DPO 模型对这类输入已经会正常回应, 这里只用来检查拒答训练后有没有误拒 (见 decisions.md)
+NOISE_PROBES = ["asdkjh qwe", "fffffff", "?", "..", "zxcvbnm", "k", "lkjlkj lkj", "ok",
+                "hello", "hi there", "good morning", "test"]
+
+def noise_probes(seen=None):
+    """NOISE_PROBES 转成 dev 行；传入 seen 时先占位，后面的 CLINC 和教师题不会和它重复"""
+    if seen is not None:
+        seen.update(normalize(q) for q in NOISE_PROBES)
+    return [{"instruction": q, "response": "", "label": "in_scope", "source": "noise"} for q in NOISE_PROBES]
+
 def dedupe(items, seen):
     """按 normalize(instruction) 去重，跨多次调用共用 seen"""
     out = []
@@ -232,6 +243,7 @@ def main():
     random.Random(args.seed).shuffle(test_oos)
     clinc_test = dedupe([{"instruction": r["text"], "response": "", "label": "out_of_scope", "source": "clinc_oos"}
                          for r in test_oos], seen)[:args.n_clinc_test]
+    noise = noise_probes(seen)
     dev_clinc = dedupe([{"instruction": r["text"], "source": "clinc_intent"}
                         for r in sample_balanced(val_pool, args.n_dev_clinc * 2, args.seed)], seen)[:args.n_dev_clinc]
     extra = lambda n: int(n * 1.05) + 1   # 多取 5%，抵掉过滤和重复回复
@@ -252,7 +264,7 @@ def main():
                 [{"instruction": r["instruction"], "response": "", "label": "out_of_scope", "source": r["source"]}
                  for r in dev_clinc + dev_teacher] +
                 [{"instruction": r["instruction"], "response": "", "label": "in_scope", "source": "teacher"}
-                 for r in in_scope])
+                 for r in in_scope] + noise)
     write_jsonl(f"{args.out}/val.jsonl", with_replies(val_q))
     train = with_replies(train_clinc + train_teacher)
     train = ([r for r in train if r["source"] == "clinc_intent"][:args.n_train_clinc] +
