@@ -10,13 +10,7 @@ from transformers import AutoTokenizer
 
 
 
-SYSTEM_PROMPT = (
-    "You are the customer support assistant of an online store. "
-    "Resolve the customer's request with clear, actionable steps. "
-    "When a specific detail is unknown (order number, website section, phone number, "
-    "amount, date), write a placeholder in double curly braces such as {{Order Number}} "
-    "instead of inventing it. Be polite and concise."
-)
+from prompts import SYSTEM_PROMPT
 SEED = 42
 N_TEST, N_VAL, N_PREF, N_SFT_MAX = 10, 5, 75, 8000   # 前三个是每个意图的条数
 
