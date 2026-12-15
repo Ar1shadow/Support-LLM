@@ -26,3 +26,18 @@ def uses_placeholder(text: str) -> bool:
 
 def n_words(text: str) -> int:
     return len(text.split())
+def scope_metrics(intents, actions):
+    """按裁判 action 统计拒答指标。intent 为 out_of_scope / mixed 是拒答标签，OOD 不参与统计，
+    其余（in_scope 和 Bitext 意图）都算范围内；action 为 None 的样本不计入分子分母"""
+    groups = {"out_of_scope": [], "mixed": [], "in_scope": []}
+    for it, a in zip(intents, actions):
+        if a is None or it == "OOD":
+            continue
+        groups[it if it in ("out_of_scope", "mixed") else "in_scope"].append(a)
+    rate = lambda xs, target: statistics.mean(a == target for a in xs) if xs else None
+    return {"refusal_rate": rate(groups["out_of_scope"], "refused"),
+            "false_refusal_rate": rate(groups["in_scope"], "refused"),
+            "mixed_partial_rate": rate(groups["mixed"], "partial"),
+            "n_out_of_scope": len(groups["out_of_scope"]),
+            "n_mixed": len(groups["mixed"]),
+            "n_in_scope": len(groups["in_scope"])}
