@@ -51,3 +51,30 @@ def test_keep_reply_rejects_copied_scope_list():
 def test_reply_prompt_has_no_fixed_list():
     assert "orders, delivery, returns, refunds, payments" not in prompts.REPLY_PROMPT
     assert len(prompts.STYLES) == 8
+
+import json, pytest
+from refusal_data import apply_replies, check_overwrite
+
+GOOD = "Weather forecasts are not something this chat covers, but if a delivery of yours is affected by the storm, tell me and we can look at it."
+
+def test_apply_replies_sets_reply_and_author():
+    rows = [{"instruction": "q0", "response": "old", "label": "out_of_scope", "source": "teacher", "reply_by": "teacher"},
+            {"instruction": "q1", "response": "old", "label": "out_of_scope", "source": "clinc_intent", "reply_by": "teacher"}]
+    out, bad = apply_replies(rows, {0: GOOD, 1: GOOD + " Thanks."}, "claude-agent")
+    assert bad == [] and out[0]["response"] == GOOD and out[1]["reply_by"] == "claude-agent"
+    assert out[1]["source"] == "clinc_intent" and rows[0]["response"] == "old"
+
+def test_apply_replies_reports_missing_and_bad():
+    rows = [{"instruction": "q0", "response": "", "label": "out_of_scope", "source": "teacher"}] * 2
+    _, bad = apply_replies(rows, {0: "No."}, "claude-agent")
+    assert bad == [0, 1]
+
+def test_check_overwrite(tmp_path):
+    p = tmp_path / "train.jsonl"
+    check_overwrite(str(p), force=False)                       # 文件不存在: 可以写
+    p.write_text(json.dumps({"instruction": "q", "reply_by": "teacher"}) + "\n")
+    check_overwrite(str(p), force=False)                       # 教师生成的: 可以覆盖
+    p.write_text(json.dumps({"instruction": "q", "reply_by": "claude-agent"}) + "\n")
+    with pytest.raises(SystemExit, match="claude-agent"):
+        check_overwrite(str(p), force=False)
+    check_overwrite(str(p), force=True)

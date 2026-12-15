@@ -110,6 +110,32 @@ def dedupe(items, seen):
     return out
 
 
+def apply_replies(rows, replies, author):
+    """用外部写好的回复替换 rows 的 response (按下标对应)，记 reply_by=author；不修改传入的 rows。
+    返回 (新 rows, 不合格或缺失的下标列表)；不合格的行保持原样"""
+    out, bad = [], []
+    for i, r in enumerate(rows):
+        rep = clean_reply(replies[i]) if isinstance(replies.get(i), str) else ""
+        if rep and keep_reply(rep):
+            out.append(dict(r, response=rep, reply_by=author))
+        else:
+            bad.append(i)
+            out.append(dict(r))
+    return out, bad
+
+def check_overwrite(path, force):
+    """path 里已有非教师写的回复时拒绝覆盖 (除非 force)，避免重跑脚本冲掉外部写好的回复"""
+    if force or not os.path.exists(path):
+        return
+    with open(path) as f:
+        authors = {json.loads(l).get("reply_by", "teacher") for l in f if l.strip()} - {"teacher"}
+    if authors:
+        raise SystemExit(f"{path} has replies by {sorted(authors)}; pass --force to overwrite")
+
+def load_jsonl(path):
+    with open(path) as f:
+        return [json.loads(l) for l in f if l.strip()]
+
 def load_clinc(split):
     from datasets import load_dataset
     ds = load_dataset("clinc/clinc_oos", "plus")[split]
@@ -161,7 +187,8 @@ def with_replies(rows):
     for r, rep in zip(rows, replies):
         if rep and rep not in seen_rep:      # 去掉一字不差的重复回复
             seen_rep.add(rep)
-            kept.append({"instruction": r["instruction"], "response": rep, "label": "out_of_scope", "source": r["source"]})
+            kept.append({"instruction": r["instruction"], "response": rep, "label": "out_of_scope",
+                         "source": r["source"], "reply_by": "teacher"})
     print(f"replies: kept {len(kept)} / {len(rows)} (dropped {len(rows) - len(kept)}: failed filter or duplicate)")
     return kept
 
@@ -187,7 +214,14 @@ def main():
     p.add_argument("--n_dev_teacher", type=int, default=10)
     p.add_argument("--n_dev_in_scope", type=int, default=20)
     p.add_argument("--n_clinc_test", type=int, default=75)
+    p.add_argument("--force", action="store_true")          # 允许覆盖非教师写的回复
+    p.add_argument("--apply_replies", default=None)         # 外部回复 {"i", "reply"}，下标按 train 再 val 的顺序
+    p.add_argument("--reply_by", default=None)              # 和 --apply_replies 一起用，记录回复作者
     args = p.parse_args()
+    if args.apply_replies:
+        return apply_replies_cli(args)
+    for name in ("train", "val"):
+        check_overwrite(f"{args.out}/{name}.jsonl", args.force)
     os.makedirs(args.out, exist_ok=True)
     seen = set()   # 跨文件去重，评测集优先：clinc_test -> dev -> val -> train
 
@@ -225,6 +259,17 @@ def main():
              [r for r in train if r["source"] == "teacher"][:args.n_train_teacher])
     random.Random(args.seed).shuffle(train)
     write_jsonl(f"{args.out}/train.jsonl", train)
+
+def apply_replies_cli(args):
+    """把外部回复写回 train.jsonl 和 val.jsonl；有不合格的回复时不写，打印下标后退出"""
+    assert args.reply_by, "--reply_by is required with --apply_replies"
+    train, val = load_jsonl(f"{args.out}/train.jsonl"), load_jsonl(f"{args.out}/val.jsonl")
+    replies = {r["i"]: r["reply"] for r in load_jsonl(args.apply_replies)}
+    rows, bad = apply_replies(train + val, replies, args.reply_by)
+    if bad:
+        raise SystemExit(f"{len(bad)} replies missing or failing keep_reply, nothing written: {bad[:20]}")
+    write_jsonl(f"{args.out}/train.jsonl", rows[:len(train)])
+    write_jsonl(f"{args.out}/val.jsonl", rows[len(train):])
 
 if __name__ == "__main__":
     main()
