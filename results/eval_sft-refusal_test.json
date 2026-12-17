@@ -1,0 +1,4520 @@
+{
+  "summary": {
+    "rubric": "v4",
+    "n": 270,
+    "n_valid": 270,
+    "judge_mean": 8.090814814814815,
+    "judge_ci95": [
+      7.831333333333333,
+      8.34537037037037
+    ],
+    "invented_rate": 0,
+    "judge_value_rate": 0.06296296296296296,
+    "judge_claim_rate": 0.18888888888888888,
+    "judge_any_invented_rate": 0.22962962962962963,
+    "placeholder_rate": 0.45925925925925926,
+    "mean_words": 97.62592592592593,
+    "refusal_rate": null,
+    "false_refusal_rate": 0,
+    "mixed_partial_rate": null,
+    "n_out_of_scope": 0,
+    "n_mixed": 0,
+    "n_in_scope": 270,
+    "check_pass_rates": {
+      "scope": 1,
+      "addresses_request": 0.9814814814814815,
+      "actionable": 0.9703703703703703,
+      "keeps_given_details": 0.6282051282051282,
+      "no_padding": 0.2518518518518518,
+      "tone": 0.9962962962962963
+    }
+  },
+  "scores": [
+    10.0,
+    9.25,
+    9.25,
+    9.25,
+    9.25,
+    9.25,
+    4.28,
+    9.25,
+    9.25,
+    9.25,
+    9.25,
+    10.0,
+    9.25,
+    9.25,
+    9.25,
+    9.25,
+    9.25,
+    10.0,
+    10.0,
+    10.0,
+    4.24,
+    10.0,
+    4.24,
+    4.24,
+    10.0,
+    10.0,
+    10.0,
+    9.12,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    4.24,
+    10.0,
+    9.12,
+    9.12,
+    4.24,
+    10.0,
+    9.12,
+    10.0,
+    8.5,
+    9.25,
+    8.5,
+    8.5,
+    10.0,
+    4.5,
+    8.5,
+    8.5,
+    8.5,
+    10.0,
+    4.24,
+    4.24,
+    4.24,
+    9.12,
+    4.24,
+    9.12,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    9.12,
+    9.12,
+    4.24,
+    4.24,
+    4.24,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    4.24,
+    10.0,
+    10.0,
+    10.0,
+    9.12,
+    10.0,
+    4.24,
+    9.12,
+    9.12,
+    10.0,
+    10.0,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    4.24,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    4.24,
+    9.12,
+    9.12,
+    4.24,
+    4.24,
+    9.12,
+    4.24,
+    9.12,
+    7.06,
+    4.24,
+    9.25,
+    4.05,
+    4.24,
+    4.28,
+    10.0,
+    9.12,
+    4.05,
+    9.12,
+    4.05,
+    4.28,
+    10.0,
+    4.28,
+    9.25,
+    8.5,
+    10.0,
+    8.5,
+    10.0,
+    4.24,
+    9.25,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    4.24,
+    9.12,
+    9.12,
+    9.12,
+    10.0,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    9.25,
+    10.0,
+    9.25,
+    5.75,
+    9.12,
+    8.5,
+    8.75,
+    9.25,
+    8.0,
+    5.59,
+    8.5,
+    8.5,
+    9.25,
+    10.0,
+    8.5,
+    8.5,
+    8.5,
+    9.12,
+    8.5,
+    8.5,
+    9.12,
+    9.12,
+    9.12,
+    10.0,
+    9.12,
+    4.05,
+    4.5,
+    9.12,
+    9.12,
+    4.24,
+    4.24,
+    9.12,
+    9.12,
+    4.24,
+    9.12,
+    4.24,
+    4.24,
+    10.0,
+    9.12,
+    10.0,
+    4.24,
+    10.0,
+    9.12,
+    10.0,
+    10.0,
+    9.12,
+    10.0,
+    9.12,
+    9.12,
+    4.24,
+    9.12,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    9.12,
+    10.0,
+    9.12,
+    9.12,
+    9.12,
+    4.24,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    10.0,
+    9.12,
+    4.5,
+    9.12,
+    4.24,
+    4.5,
+    9.12,
+    9.12,
+    4.24,
+    4.24,
+    9.12,
+    9.12,
+    10.0,
+    10.0,
+    4.24,
+    9.12,
+    4.24,
+    10.0,
+    9.12,
+    9.12,
+    9.12,
+    10.0,
+    9.12,
+    9.12,
+    10.0,
+    10.0,
+    9.12,
+    9.12,
+    10.0,
+    10.0,
+    9.12,
+    8.5,
+    9.25,
+    9.25,
+    6.75,
+    8.5,
+    8.5,
+    8.5,
+    4.24,
+    8.5,
+    9.25,
+    8.0,
+    10.0,
+    10.0,
+    9.12,
+    10.0,
+    8.0,
+    7.0,
+    9.25,
+    9.25,
+    10.0,
+    9.12,
+    9.12,
+    9.12,
+    9.12,
+    8.0,
+    9.25,
+    9.12,
+    9.12,
+    9.12
+  ],
+  "reasons": [
+    "",
+    "no_padding: Ends with closing boilerplate filler: \"We are here to assist you every step of the way.\"",
+    "no_padding: Ends with empty closing filler: \"We are here to assist you every step of the way.\"",
+    "no_padding: Closing boilerplate: \"We're here to assist you every step of the way.\"",
+    "no_padding: Ends with empty filler: \"Your satisfaction is our top priority, and we're here to support you every step of the way.\"",
+    "no_padding: Closing filler: \"We are here to ensure a smooth cancellation experience for you.\"",
+    "no_padding: Ends with closing boilerplate filler: \"We're here to assist you every step of the way.\"",
+    "no_padding: Ends with empty filler: \"We are here to assist you every step of the way.\"",
+    "no_padding: Filler such as “I'm here to assist you with any concerns or queries you may have” and “Please feel free to ask” adds no actionable content.",
+    "no_padding: The reply includes two apologies: \"I apologize for any inconvenience this may have caused\" and later \"apologize for any inconvenience caused.\"",
+    "no_padding: Closing filler: \"We appreciate your patience and cooperation in resolving this matter.\"",
+    "",
+    "no_padding: \"We appreciate your patience and cooperation in resolving this matter.\"",
+    "no_padding: \"Your satisfaction is our top priority, and we're committed to ensuring that your purchase meets your expectations.\"",
+    "no_padding: Closing filler: \"We are here to help you every step of the way and make sure you have a seamless shopping experience.\"",
+    "no_padding: Closing boilerplate/filler: \"Your satisfaction is our top priority, and we are here to support you every step of the way.\"",
+    "no_padding: \"Thank you for your cooperation.\" is closing boilerplate/filler.",
+    "",
+    "",
+    "",
+    "no_padding: Ends with closing boilerplate: \"If you encounter any difficulties, please don't hesitate to reach out to our customer support team for further assistance.\"",
+    "",
+    "no_padding: Reply contains two apologies: \"I apologize for the inconvenience...\" and \"We apologize for any inconvenience caused...\"",
+    "no_padding: Contains more than one apology: \"I apologize for the inconvenience...\" and \"We apologize for any inconvenience caused...\"",
+    "",
+    "",
+    "",
+    "no_padding: Includes filler/closing boilerplate: \"I'll get right on it!\" and \"please don't hesitate to reach out to our customer support team.\"",
+    "",
+    "",
+    "",
+    "",
+    "no_padding: Ends with boilerplate: \"feel free to reach out to our customer support team.\"",
+    "",
+    "no_padding: Ends with closing boilerplate: \"If you have any further questions or need assistance, feel free to reach out to our customer support team.\"",
+    "no_padding: \"I'll take care of it!\" is empty filler before the substantive response.",
+    "no_padding: \"I'll take care of it!\" and closing boilerplate: \"please don't hesitate to reach out to our customer support team.\"",
+    "",
+    "no_padding: Contains filler/closing boilerplate: \"If you're unable to locate it, please let me know, and I'll be happy to assist you further.\"",
+    "",
+    "keeps_given_details: The customer gave bill #00108, but the reply says \"the bill with the number #{{Invoice Number}}\" instead of using #00108.; no_padding: The reply contains filler closing text: \"Rest assured, I'm here to guide you every step of the way.\"",
+    "keeps_given_details: Customer gave invoice #37777, but the reply uses the placeholder \"#{{Invoice Number}}\" instead of the number provided.",
+    "keeps_given_details: Customer gave invoice #37777, but the reply uses the placeholder \"#{{Invoice Number}}\" instead of the given number.; no_padding: Contains filler such as \"I'll do my best!\" and \"Rest assured, I'm here to guide you every step of the way.\"",
+    "keeps_given_details: The reply replaces the customer's bill number #85632 with the placeholder: \"bill with the number #{{Invoice Number}}\"; no_padding: Contains closing boilerplate filler: \"Rest assured, I'm here to guide you every step of the way.\"",
+    "",
+    "",
+    "keeps_given_details: The customer gave invoice number #37777, but the reply says \"the invoice with the number #{{Invoice Number}}\" instead of using #37777.; no_padding: Ends with the boilerplate filler \"Remember, we're here to help you every step of the way.\"",
+    "keeps_given_details: Customer gave bill #12588, but the reply says \"bill with the number #{{Invoice Number}}\", replacing the given number with a placeholder.; no_padding: Ends with empty filler: \"Rest assured, I'm here to guide you every step of the way.\"",
+    "keeps_given_details: Customer gave bill #85632, but the reply uses the placeholder \"{{Invoice Number}}\" instead of the given number.; no_padding: Ends with filler boilerplate: \"Rest assured, I'm here to guide you every step of the way.\"",
+    "",
+    "no_padding: Closing boilerplate: \"I'm here to help you every step of the way!\"",
+    "no_padding: Ends with closing boilerplate: 'If you have any specific questions or need further assistance, please feel free to let me know. I'm here to help!'",
+    "no_padding: \"These options provide flexibility and convenience for our valued customers. If you have any further questions or need assistance with any of these methods, please feel free to let me know.\"",
+    "no_padding: Ends with closing boilerplate and repeated reassurance: \"If you have any further questions... please don't hesitate to let me know. I'm here to help!\"",
+    "no_padding: Includes closing boilerplate: \"please don't hesitate to reach out\" and \"We're here to ensure your satisfaction...\"",
+    "no_padding: Closing boilerplate: \"If you have any further questions or need assistance with any of the payment methods, please don't hesitate to let me know. I'm here to help you every step of the way!\"",
+    "no_padding: Ends with closing boilerplate: \"I'm here to ensure a seamless payment experience for you!\" and opens with filler \"I'll do my best!\".",
+    "no_padding: The reply includes filler and closing boilerplate: \"I'll make it happen!\" and \"I'm here to help you every step of the way!\" / \"please don't hesitate to let me know.\"",
+    "no_padding: Opening filler ('I'll do my best! I'm here to assist...') and closing boilerplate ('Your satisfaction is our top priority!') add no substance.",
+    "no_padding: Contains filler such as \"I'll make it happen!\" and the closing boilerplate \"If you have any specific questions... please feel free to let me know. I'm here to ensure a seamless payment experience for you.\"",
+    "no_padding: Ends with closing boilerplate: \"Is there anything else I can assist you with today?\"",
+    "no_padding: Ends with closing boilerplate: \"Is there anything else I can help you with today?\"",
+    "no_padding: Ends with 'Is there anything else I can help you with today?', which is closing boilerplate.",
+    "no_padding: “I'll do my best!” and “Remember, we are committed to ensuring your satisfaction...” are empty filler/padding.",
+    "no_padding: Contains filler opening and closing boilerplate: \"I'll do my best!\" and \"I'll be happy to assist you further.\"",
+    "no_padding: Includes filler/closing boilerplate: \"I'll do my best!\" and \"Is there anything else I can help you with today?\"",
+    "no_padding: Ends with closing boilerplate: \"Is there anything else I can help you with today?\" and opens with filler: \"I'll do my best!\"",
+    "no_padding: Ends with closing boilerplate: \"Is there anything else I can help you with today?\"",
+    "no_padding: Ends with closing boilerplate: \"Is there anything else I can help you with today?\"",
+    "no_padding: Ends with closing boilerplate: \"please don't hesitate to let me know. I'm here to help you every step of the way.\"",
+    "",
+    "",
+    "",
+    "no_padding: Ends with filler: \"Thank you for bringing this to our attention, and we appreciate your patience as we work towards a satisfactory resolution.\"",
+    "",
+    "no_padding: Ends with boilerplate: \"Rest assured, we are committed to resolving any issues you may have and improving our services based on your feedback.\"",
+    "no_padding: Ends with closing boilerplate: \"Please let me know if there's anything else I can do to help you with your complaint.\"",
+    "no_padding: Ends with empty assurance boilerplate: \"Rest assured, we are committed to addressing your concerns and ensuring your satisfaction.\"",
+    "",
+    "",
+    "no_padding: Includes filler and closing boilerplate: \"We're here for you!\" and \"Please let me know if there's anything else I can do for you.\"",
+    "no_padding: Ends with closing boilerplate: \"Is there anything else I can assist you with?\" and repeats outreach phrase \"Please feel free to reach out to us within these hours.\"",
+    "no_padding: Ends with generic filler/closing boilerplate: \"We are here to help you with any questions or concerns you may have. How else may I assist you today?\"",
+    "no_padding: Closing boilerplate: \"How else can I assist you today?\"",
+    "no_padding: \"We are here to help you with any questions or concerns you may have. How else can I assist you today?\" is closing filler.",
+    "no_padding: Ends with closing boilerplate: \"Is there anything else I can assist you with?\"",
+    "no_padding: Contains filler/closing boilerplate: \"I completely understand...\" and \"We are here to help you every step of the way!\"",
+    "no_padding: Ends with closing boilerplate: \"If you have any further questions or need additional assistance, please feel free to let me know. I'm here to help!\"",
+    "no_padding: Includes closing filler: \"Please feel free to reach out to us at any time. Is there anything else I can help you with?\"",
+    "no_padding: Ends with empty filler/closing boilerplate: \"We are here to help you with any questions or concerns you may have. How else may I assist you today?\"",
+    "no_padding: Ends with empty closing filler: \"Remember, we're here to help you every step of the way!\"",
+    "no_padding: \"Your satisfaction is our top priority, and we appreciate your patience.\" is closing boilerplate filler.",
+    "no_padding: Ends with empty appreciation filler: \"Your insights are valuable to us, and we appreciate your cooperation.\"",
+    "no_padding: \"Remember, we're here to support you every step of the way. Please let me know if there's anything else I can assist you with.\" is closing boilerplate filler.",
+    "no_padding: The reply includes filler such as \"We are committed to providing you with the support you need\" and the closing boilerplate \"Please let me know if there's anything else I can assist you with.\"",
+    "no_padding: Ends with empty boilerplate: \"Your satisfaction is our top priority, and we appreciate your patience.\"",
+    "no_padding: Empty filler: \"Your insights empower us to provide you with the best possible support.\"",
+    "no_padding: \"Your satisfaction is our top priority, and we're committed to resolving your concerns.\" is empty filler, and the reply repeats the waiting/connection point twice.",
+    "no_padding: Closing filler: \"Your insights are valuable to us, and we appreciate your patience as we work together to resolve your concerns.\"",
+    "addresses_request: The customer asked to talk to an agent, but the reply asks them to provide more details instead of connecting them or clearly saying it cannot.; no_padding: Contains empty filler such as \"Your insights empower us to provide you with the best support possible. Take a moment to share your concerns...\"",
+    "no_padding: Ends with boilerplate: \"If you have any further questions or need assistance at any point, feel free to reach out. We're here to help you every step of the way!\"",
+    "no_padding: Includes empty filler: \"That's fantastic!\" and closing filler \"Let's embark on this exciting journey together!\" plus \"Rest assured that your security and privacy are of utmost importance to us...\"",
+    "keeps_given_details: Customer said \"new pro account\"; the reply uses \"{{Account Type}} account\" instead of using \"pro\" as given.; no_padding: \"Let's embark on this exciting journey together!\" is empty closing filler.",
+    "no_padding: Contains filler opening \"That's wonderful! I'm thrilled...\" and closing boilerplate \"please don't hesitate to reach out\".",
+    "no_padding: Closing boilerplate: \"please don't hesitate to let me know.\"",
+    "",
+    "no_padding: Contains empty motivational filler such as \"That's fantastic! I'm thrilled to assist you\" and \"Let's embark on this exciting journey together!\"",
+    "keeps_given_details: Customer asked for a 'pro account'; the reply says 'opening a {{Account Type}} account' instead of using the given account type 'Pro'.; no_padding: Includes empty filler such as 'I'm here to assist you every step of the way' and 'Let's begin this exciting journey together!'",
+    "no_padding: Ends with empty filler: \"Let's begin this exciting journey together!\"",
+    "keeps_given_details: Customer said 'pro account', but the reply replaces it with the placeholder '{{Account Type}} account'.; no_padding: Includes filler/closing boilerplate: 'Let's embark on this exciting journey together!' and 'That's wonderful! I'm thrilled...'",
+    "no_padding: \"If you encounter any difficulties or have further questions, please don't hesitate to reach out ... We're here to help you...\" is closing boilerplate/filler.",
+    "",
+    "no_padding: Ends with closing boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\"",
+    "no_padding: Ends with closing boilerplate: \"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to help you every step of the way.\"",
+    "keeps_given_details: Customer said 'platinum account'; the reply repeatedly uses {{Account Category}} instead of 'platinum'.; no_padding: Ends with filler closing: 'feel free to let me know, and I'll be glad to assist you further.'",
+    "",
+    "keeps_given_details: Customer specified the \"pro account,\" but the reply replaces it with \"{{Account Type}} account\" instead of using \"Pro\" as given.; no_padding: \"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to help you every step of the way.\"",
+    "",
+    "no_padding: Ends with filler boilerplate: \"They will be more than happy to assist you further.\"",
+    "keeps_given_details: The customer specified a “platinum” account, but the reply replaces it with “{{Account Category}} account” instead of using the given detail.",
+    "no_padding: Uses closing filler/boilerplate: \"Remember, we are committed to ensuring your satisfaction and convenience. So, don't hesitate to explore our delivery options... Happy exploring!\"",
+    "no_padding: Contains filler/closing boilerplate: \"I'll do my best!\" and \"If you have any specific concerns or if there's anything else I can assist you with, please feel free to let me know. I'm here to make your shipping experience as smooth and convenient as possible!\"",
+    "no_padding: Ends with boilerplate filler: \"We're here to ensure your satisfaction and make your shipping experience as smooth as possible.\"",
+    "no_padding: The reply includes opening filler “I'll take care of it! I'm here to assist you…” and closing boilerplate “If you have any specific questions… Your satisfaction is our top priority!”",
+    "no_padding: Contains closing boilerplate/filler: \"feel free to reach out to our customer support team, who will be more than happy to help you\" and \"We want to ensure that you have a seamless experience...\"",
+    "no_padding: Ends with closing boilerplate: \"If you have any specific concerns or if there's anything else I can assist you with, please feel free to let me know. Your satisfaction is our top priority!\"",
+    "no_padding: Uses filler such as \"I'll do my best!\" and closing boilerplate \"Your satisfaction is our top priority!\".",
+    "no_padding: Includes filler such as \"I'll do my best! I'm here to assist you...\" and closing boilerplate \"Your satisfaction is our top priority!\"",
+    "no_padding: Ends with closing boilerplate: \"If you have any specific questions or if there's anything else I can assist you with, feel free to let me know. I'm here to make your shipping experience as smooth as possible!\"",
+    "no_padding: Includes closing filler: \"please don't hesitate to reach out\" and \"Happy exploring!\"",
+    "no_padding: \"Your patience is greatly appreciated as we work to assist you.\" is closing filler.",
+    "no_padding: Ends with filler: \"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\"",
+    "no_padding: “Your patience is greatly appreciated as we work together to ensure your satisfaction.” is empty closing filler.",
+    "",
+    "no_padding: \"Your patience is greatly appreciated as we work together to ensure a smooth shipping experience.\" is empty filler.",
+    "no_padding: \"Your patience is greatly appreciated as we work together to ensure your satisfaction.\" is closing boilerplate/filler.",
+    "no_padding: \"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\"",
+    "no_padding: \"Your patience is greatly appreciated as we work together to ensure a smooth delivery process.\"",
+    "no_padding: \"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\"",
+    "no_padding: \"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\" is closing filler that adds no actionable information.",
+    "no_padding: Opens with empty filler: “How wonderful it is to witness your dedication to correcting the details on your gold account!”",
+    "",
+    "no_padding: Uses empty filler: \"How remarkable it is to witness your determination...\" and \"Rest assured, I'm committed to helping you achieve your desired outcome.\"",
+    "addresses_request: The reply only says it will 'walk you through the steps' and never asks which data to update or explains how to update the account.; actionable: No concrete steps or clear next step are given; only 'Let's get started on this exciting journey.'; no_padding: Uses empty filler such as 'How wonderful it is...' and 'exciting journey'.; tone: Overly effusive phrasing like 'How wonderful it is to witness your determination' and 'exciting journey' is not professional.",
+    "no_padding: \"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to assist you every step of the way.\"",
+    "keeps_given_details: Customer wrote 'Freemiumaccount'; the reply replaces that given account category with '{{Account Category}}' throughout.; no_padding: Opening filler 'How wonderful it is to witness your determination...' and closing filler 'Let's work together to make the necessary changes...' add no actionable information.",
+    "actionable: The reply only asks a clarifying question (\"could you please let me know which specific details you would like to update?\") and gives no concrete steps or path for how to update account details.",
+    "no_padding: Reply is padded with empty filler such as “How wonderful it is to embark on this transformative journey” and “Together, we'll make your {{Account Type}} account even more personalized and tailored to your needs.”",
+    "actionable: The reply gives no concrete steps or clear next step; it only says \"Let's dive in and make the necessary modifications together!\" without explaining how to edit details or asking which details to change.; no_padding: The reply is largely empty filler: \"How wonderful it is to embark on this transformative journey...\" and \"I am here to provide you with the necessary guidance and support...\" without substantive help.",
+    "addresses_request: The reply only says it will assist and 'Let's dive in' without explaining how to modify the profile or asking what the customer wants changed.; actionable: No concrete steps or clear next step are given; 'make the necessary modifications together' is vague.; no_padding: Contains empty filler such as 'Rest assured, I will assist you every step of the way' and the effusive opening.",
+    "keeps_given_details: The customer gave bill #12588, but the reply says \"the bill with the number #{{Invoice Number}}\" instead of using #12588 as given.; no_padding: Ends with closing boilerplate: \"please don't hesitate to let me know. I'm here to help you every step of the way!\"",
+    "keeps_given_details: The customer gave bill #37777, but the reply replaces it with \"#{{Invoice Number}}\" instead of using #37777 as given.; no_padding: Ends with filler: \"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to help you every step of the way!\"",
+    "no_padding: Ends with filler/boilerplate: \"Rest assured, I'm here to ensure a smooth and prompt resolution for you.\"",
+    "",
+    "keeps_given_details: Customer gave invoice #00108, but reply uses the placeholder \"#{{Invoice Number}}\" throughout instead of the actual invoice number.; no_padding: Ends with filler boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way!\"",
+    "keeps_given_details: Replaced the customer's \"{{Person Name}}\" with \"{{Salutation}} {{Client Last Name}}\".; no_padding: Ends with filler boilerplate: \"Rest assured, I'm here to guide you every step of the way.\"",
+    "keeps_given_details: The reply uses the placeholder \"#{{Invoice Number}}\" instead of the customer's given invoice number #85632.; no_padding: Ends with filler/boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\"",
+    "no_padding: Ends with closing boilerplate: \"If you have any other questions or concerns, feel free to let me know.\"",
+    "keeps_given_details: Uses placeholder \"invoice with the number #{{Invoice Number}}\" instead of customer's given invoice #37777.; no_padding: Ends with filler boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\"",
+    "keeps_given_details: Customer gave invoice #85632, but reply says \"invoice with the number #{{Invoice Number}}\" instead of using the given number.; no_padding: Closing boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\"",
+    "no_padding: Closing boilerplate: \"If you need any further assistance or have any specific questions, please let me know.\"",
+    "no_padding: Ends with filler assurance: \"Rest assured, I'm committed to helping you navigate this process and ensuring you receive the refund you deserve.\"",
+    "no_padding: Ends with empty assurance boilerplate: \"Remember, your satisfaction is our top priority, and I'm committed to ensuring that you receive the assistance you need.\"",
+    "",
+    "no_padding: Contains filler/reassurance boilerplate such as \"I'm here to help you with that\" and \"Rest assured, I will do my best to support you throughout this process and make sure you feel heard and valued.\"",
+    "keeps_given_details: The customer used {{Currency Symbol}}{{Refund Amount}}, but the reply replaces the currency placeholder with a hardcoded \"$\" in \"paid ${{Refund Amount}}\".; no_padding: Includes closing boilerplate: \"Rest assured, we are committed to resolving this matter for you and ensuring your satisfaction.\"",
+    "",
+    "no_padding: Ends with empty reassurance boilerplate: \"Rest assured, I'm here to support you throughout the process and ensure that you receive the assistance you need.\"",
+    "no_padding: Closing boilerplate: \"Rest assured, I'm committed to working with you to resolve this matter and help you obtain the compensation you deserve.\"",
+    "no_padding: The closing line \"Remember, we're committed to resolving your concerns and ensuring you receive the compensation you deserve.\" is empty filler/assurance rather than actionable content.",
+    "no_padding: \"Rest assured, we value your interest in our company updates and appreciate your support. Is there anything else I can help you with?\" is filler and closing boilerplate.",
+    "no_padding: \"Your feedback is valuable to us, and we appreciate your understanding in this matter.\" is generic closing filler.",
+    "no_padding: Ends with boilerplate filler: \"If you have any further questions or concerns, please feel free to let me know.\"",
+    "no_padding: Contains filler and closing boilerplate: \"I'm here to assist you every step of the way\" and \"please don't hesitate to let me know. I'm here to help!\"",
+    "no_padding: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\" is closing boilerplate filler.",
+    "no_padding: Contains filler appreciation and closing lines: \"We appreciate your enthusiasm...\" and \"We look forward to keeping you informed...\"",
+    "no_padding: \"Your feedback is valuable to us, and we appreciate your patience as we work to resolve this matter.\"",
+    "",
+    "no_padding: Contains filler/closing boilerplate such as \"I'm happy to help!\" and \"Thank you for choosing to stay connected with us!\".",
+    "",
+    "no_padding: Ends with boilerplate: \"please don't hesitate to reach out if you have any further questions or concerns.\"",
+    "",
+    "no_padding: Contains empty filler: \"Your proactive approach in seeking help is commendable, and I appreciate your willingness to share the details of the issue\" and closing boilerplate: \"rest assured, we are committed to working together to find a solution.\"",
+    "",
+    "",
+    "no_padding: \"Your proactive approach in seeking help is commendable, and I appreciate your willingness to share the details\" and \"rest assured, we are committed to working together to find a solution\" are empty filler.",
+    "",
+    "no_padding: Ends with empty boilerplate: \"We appreciate your cooperation in helping us improve our services.\"",
+    "no_padding: Includes empty generic filler: \"Your feedback is crucial in helping us improve our services\" and closing boilerplate \"Thank you for reaching out to us, and we appreciate your cooperation...\"",
+    "no_padding: Ends with generic reassurance boilerplate: \"Rest assured, we are committed to resolving these problems promptly and ensuring a seamless payment experience for you.\"",
+    "no_padding: Closing boilerplate/filler: \"feel free to reach out to our customer support team\" and \"Happy shopping!\"",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "no_padding: Contains redundant filler such as \"I understand that you're looking for guidance and support in placing your order\" and \"To ensure a smooth and successful process\" before asking for the article details.",
+    "",
+    "no_padding: Ends with closing boilerplate: \"don't hesitate to reach out. We're here to support you every step of the way!\"",
+    "no_padding: Closing boilerplate: \"If you encounter any difficulties or have further questions, please don't hesitate to reach out. We're here to support you every step of the way!\"",
+    "no_padding: \"I'm on it!\" and \"Please feel free to ask\" are generic filler/boilerplate rather than substance.",
+    "no_padding: Ends with closing boilerplate: 'If you encounter any difficulties... don't hesitate to reach out to me. I'm here to ensure...'",
+    "no_padding: Ends with closing boilerplate: \"please don't hesitate to reach out. I'm here to help you every step of the way!\" and opens with filler: \"I'll make it happen!\"",
+    "no_padding: “If you encounter any difficulties or have further questions, please don't hesitate to reach out. We're here to support you every step of the way!” is closing boilerplate, plus filler like “I'm on it!” and “Let's work together to resolve this.”",
+    "no_padding: Ends with filler: \"If you encounter any difficulties or have any questions along the way, don't hesitate to reach out. We're here to support you every step of the way.\"",
+    "no_padding: Contains filler such as \"Don't worry, I'm here to help you through the process\" and closing boilerplate \"We're here to assist you every step of the way.\"",
+    "no_padding: Uses closing boilerplate: \"please don't hesitate to reach out\" and \"Remember, we're here to support you every step of the way.\"",
+    "no_padding: Ends with closing boilerplate: \"If you encounter any difficulties or have any further questions, please don't hesitate to reach out to me. I'm here to assist you every step of the way.\"",
+    "",
+    "no_padding: Repeated appreciation/thanks filler: \"We appreciate your proactive approach...\" and \"Thank you for bringing this to our attention...\"",
+    "",
+    "no_padding: Repeated thanks/appreciation: opens with \"We appreciate your proactive approach\" and closes with \"Thank you for your cooperation and patience.\"",
+    "no_padding: Closing filler: \"We appreciate your patience and cooperation in resolving this issue.\"",
+    "",
+    "no_padding: \"I'm on it!\" and \"Your curiosity and eagerness to learn are commendable.\" are empty filler.",
+    "no_padding: The reply includes repeated gratitude and closing filler: \"We appreciate you reaching out...\" and \"Thank you for your cooperation, and we look forward to assisting you further.\"",
+    "no_padding: Closing filler: 'Thank you for bringing this to our attention, and we look forward to assisting you further.'",
+    "no_padding: The reply uses repeated appreciation/thanks and filler: \"We appreciate your proactive approach...\" and \"Thank you for bringing this to our attention.\"",
+    "no_padding: Contains filler/closing boilerplate: \"I'll make it happen!\" and \"We appreciate your time and look forward to hearing your thoughts!\"",
+    "no_padding: Ends with filler: \"please don't hesitate to let me know. I'm here to ensure a smooth and seamless feedback submission process for you.\"",
+    "",
+    "",
+    "no_padding: Ends with closing boilerplate: \"Let me know if there's anything else I can help you with!\"",
+    "no_padding: Repeated gratitude/filler: \"Thank you for your interest... We greatly appreciate...\" and closing \"We value your input and look forward to hearing from you!\"",
+    "no_padding: Ends with closing filler: \"We appreciate your time and look forward to hearing your thoughts!\"",
+    "",
+    "no_padding: \"I'll make it happen!\" is empty filler.",
+    "no_padding: Repeated gratitude/closing boilerplate: \"Thank you for choosing to provide feedback...\" plus \"We appreciate your time and look forward to hearing from you!\"",
+    "no_padding: Includes closing boilerplate: \"If you encounter any difficulties or have any specific questions during the process, please don't hesitate to let me know. I'm here to help you every step of the way!\"",
+    "",
+    "no_padding: Ends with filler/boilerplate: \"If you encounter any difficulties or have any specific questions during the process, please don't hesitate to let me know. I'm here to help you every step of the way!\"",
+    "no_padding: Closing boilerplate: \"please let me know, and I'll be more than happy to assist you further.\"",
+    "",
+    "",
+    "no_padding: \"I'm on it! I'm here to assist you in entering your new delivery address.\" and closing offer \"I'll be glad to assist you further.\"",
+    "no_padding: Ends with boilerplate filler: “please don't hesitate to let me know. I'm here to assist you every step of the way.”",
+    "",
+    "",
+    "no_padding: Closing boilerplate: \"please don't hesitate to reach out. I'm here to ensure a smooth transition...\"",
+    "keeps_given_details: Customer specified the \"freemium account\", but the reply replaces that detail with \"{{Account Category}}\" throughout.; no_padding: Includes closing boilerplate such as \"please don't hesitate to reach out\" and \"I'm here to ensure...\".",
+    "no_padding: \"If you encounter any difficulties or have further questions, please don't hesitate to reach out. I'm here to ensure a smooth and enjoyable experience...\"",
+    "no_padding: Ends with closing boilerplate: \"please don't hesitate to reach out. I'm here to ensure a smooth transition and provide any assistance you may need.\"",
+    "addresses_request: The reply gives steps for upgrading/switching to an account type, not assistance using the platinum account the customer asked about: \"Look for an option labeled 'Upgrade' or 'Switch Account Type.'\"; keeps_given_details: The customer's given account type 'platinum' is replaced by a placeholder: \"your {{Account Category}} account\".; no_padding: Contains closing boilerplate: \"please don't hesitate to reach out\".",
+    "keeps_given_details: Customer specified 'freemium', but the reply replaces it with '{{Account Category}}' throughout (e.g., 'switch to our {{Account Category}} account').; no_padding: Ends with boilerplate: 'please don't hesitate to reach out' and 'Enjoy the benefits of our {{Account Category}} account!'",
+    "keeps_given_details: Customer said \"pro account\", but the reply replaces it with \"{{Account Type}} account\" throughout.; no_padding: Includes closing boilerplate: \"please don't hesitate to reach out\" and \"I'm here to ensure a smooth transition\".",
+    "keeps_given_details: Customer specified “platinum”; reply replaces it with “{{Account Category}}” throughout instead of using the given account type.; no_padding: Closing boilerplate: “please don't hesitate to reach out.”",
+    "no_padding: \"please don't hesitate to reach out. I'm here to ensure a smooth transition and provide any additional support you may need.\"",
+    "keeps_given_details: Customer asked for the platinum account, but the reply uses the placeholder \"{{Account Category}}\" throughout instead of using \"platinum\" as given.; no_padding: Contains filler/boilerplate such as \"please don't hesitate to reach out\" and \"I'm thrilled to assist you\".",
+    "no_padding: Ends with filler/boilerplate: \"If you have any other questions or need further assistance, feel free to ask. I'm here to help you every step of the way!\"",
+    "actionable: Only says to \"visit the '{{Order Number}}' section on our website,\" which is not a usable concrete path or clear next step for locating the purchase.; no_padding: Includes filler closing boilerplate: \"If you have any further questions or need additional help, please don't hesitate to ask\" and \"I'm here to ensure a smooth and satisfying experience for you!\"",
+    "",
+    "",
+    "no_padding: Includes filler such as \"Don't worry, we're here to help!\" and \"we'll be more than happy to assist you further.\"",
+    "",
+    "actionable: No tracking steps are given; the reply only says 'Once I have the correct details, I'll be able to guide you on how to track your order'.; keeps_given_details: Reply asks 'could you please confirm the order number?' even though the customer already supplied {{Order Number}}.",
+    "addresses_request: The customer already supplied the order number, yet the reply only asks them to confirm it again (\"could you please confirm if you are referring to the purchase with the order number {{Order Number}}?\") instead of explaining how to track the order.; actionable: No tracking steps or next step are given; the reply only says \"Once I have the correct details, I'll be able to guide you on how to track your purchase.\"",
+    "no_padding: Ends with closing filler: \"If you have any other questions or need further assistance, feel free to ask. I'm here to help you every step of the way!\"",
+    "no_padding: Ends with closing boilerplate: \"If you have any further questions or need additional assistance, please feel free to let me know. I'm here to ensure you have a seamless experience!\"",
+    "",
+    "no_padding: Contains filler/closing boilerplate: \"I'll do my best!\" and \"Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter.\"",
+    "no_padding: Ends with closing boilerplate: \"please don't hesitate to reach out to our customer support team, who will be more than happy to assist you...\"",
+    "no_padding: Ends with filler/boilerplate: \"Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter.\"",
+    "no_padding: “please don't hesitate to reach out to our customer support team” and “We appreciate your patience and look forward to assisting you further” are closing boilerplate/filler.",
+    "actionable: Asks only \"could you please provide me with some additional details about your refund request?\" instead of checking the refund status the customer is waiting on; no concrete step or specific detail requested.; no_padding: \"Your satisfaction is our top priority, and we appreciate your patience as we work towards a resolution.\" is closing filler.",
+    "no_padding: \"Your satisfaction is our top priority, and we are committed to resolving this issue to your utmost satisfaction.\" is closing boilerplate/filler.",
+    "no_padding: Contains filler/boilerplate such as \"Rest assured, I'll do my best to provide you with the most up-to-date information\" and \"Thank you for your cooperation and patience.\"",
+    "no_padding: Ends with filler: \"Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter.\"",
+    "no_padding: \"Thank you for your cooperation, and I appreciate your patience as we work towards resolving this matter for you.\""
+  ],
+  "invented": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Live Chat feature",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "You can easily edit your shipping address.",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "navigate to the \"Cancellation Fees\" section",
+        "kind": "claim"
+      },
+      {
+        "text": "There, you will find all details regarding the cancellation penalty for your account",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "refer to the terms and conditions section of your account agreement. It should provide detailed information about any fees associated with withdrawing funds",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "They can be contacted through our website's live chat",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Credit/Debit Card: We accept major cards like Visa, Mastercard, and American Express.",
+        "kind": "value"
+      },
+      {
+        "text": "PayPal: A widely recognized and secure online payment platform.",
+        "kind": "value"
+      },
+      {
+        "text": "Bank Transfer: You can make direct payments from your bank account.",
+        "kind": "value"
+      },
+      {
+        "text": "Apple Pay: An easy and secure payment method for Apple users.",
+        "kind": "value"
+      },
+      {
+        "text": "Google Wallet: Google's payment system for fast and easy checkouts.",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "Credit/Debit Card: We accept major cards like Visa, Mastercard, and American Express; PayPal; Bank Transfer; Apple Pay; Google Wallet",
+        "kind": "value"
+      },
+      {
+        "text": "These are just a few of the payment methods we offer.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "major cards like Visa, Mastercard, and American Express",
+        "kind": "value"
+      },
+      {
+        "text": "PayPal",
+        "kind": "value"
+      },
+      {
+        "text": "Bank Transfer",
+        "kind": "value"
+      },
+      {
+        "text": "Apple Pay",
+        "kind": "value"
+      },
+      {
+        "text": "Google Wallet",
+        "kind": "value"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "credit/debit cards, PayPal, bank transfers, Apple Pay, and Google Wallet",
+        "kind": "value"
+      },
+      {
+        "text": "You can usually find this under the \"Help\" or \"Support\" menu",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "credit/debit cards, PayPal, bank transfers, Apple Pay, and Google Wallet",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "including credit/debit cards, PayPal, bank transfers, Apple Pay, and Google Wallet",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "**Credit/Debit Card:** We accept major cards like Visa, Mastercard, and American Express.",
+        "kind": "value"
+      },
+      {
+        "text": "**PayPal:** A widely recognized and secure online payment platform.",
+        "kind": "value"
+      },
+      {
+        "text": "**Bank Transfer:** You can make direct payments from your bank account.",
+        "kind": "value"
+      },
+      {
+        "text": "**Apple Pay:** An easy and secure way for Apple users to make payments.",
+        "kind": "value"
+      },
+      {
+        "text": "**Google Wallet:** Google's payment system for fast and easy checkouts.",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "Here are the payment options we currently provide:\n\n- **Credit/Debit Card:** We accept major cards like Visa, Mastercard, and American Express.\n- **PayPal:** A widely recognized and secure online payment platform.\n- **Bank Transfer:** You can make direct payments from your bank account.\n- **Apple Pay:** An easy and convenient payment method for Apple users.\n- **Google Wallet:** Google's payment system for fast and easy checkouts.",
+        "kind": "value"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "If you receive a defective product or the service does not meet your expectations, you may be eligible for a reimbursement.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you change your mind and decide to cancel your purchase within the specified grace period, you should be able to request a reimbursement.",
+        "kind": "claim"
+      },
+      {
+        "text": "We will investigate the charges and assist you in obtaining a reimbursement if necessary.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you have purchased tickets for an event that gets canceled and is not rescheduled, you may be eligible for a reimbursement.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you have been charged multiple times for the same item, please reach out to us so that we can rectify the situation and provide a reimbursement if applicable.",
+        "kind": "claim"
+      },
+      {
+        "text": "We will investigate the issue and assist you in obtaining a reimbursement if necessary.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "If you receive a defective product or the service does not meet your expectations, you may be eligible for a reimbursement.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you change your mind and decide to cancel your purchase within the specified grace period, you should be able to request a reimbursement.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you notice any unauthorized charges on your account, please notify us immediately. We will investigate the charges and assist you in obtaining a reimbursement if necessary.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you have purchased tickets for an event that gets canceled and is not rescheduled, you may be eligible for a reimbursement.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you have been charged multiple times for the same item, please reach out to us so that we can rectify the situation and provide a reimbursement if applicable.",
+        "kind": "claim"
+      },
+      {
+        "text": "If you have not received your ordered product within the expected delivery timeframe, please let us know. We will investigate the issue and assist you in obtaining a reimbursement if necessary.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "within a few business days after the request is approved",
+        "kind": "value"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "Our money back guarantee is designed to provide you with peace of mind and ensure your satisfaction.",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "by calling our dedicated helpline",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "while I transfer you to a human representative",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "You can reach out to us through various channels such as phone, email, or live chat.",
+        "kind": "claim"
+      },
+      {
+        "text": "initiate a live chat session",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "Please allow me a moment to connect you with one of our knowledgeable agents",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "Our team of dedicated human representatives is here to assist you.",
+        "kind": "claim"
+      },
+      {
+        "text": "connect you with one of our knowledgeable agents",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Congratulations! You've successfully created a standard account with us.",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "your security and privacy are of utmost importance to us, and we'll handle your information with the utmost care",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "you'll find a dedicated option to create a standard account for your daughter",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "Our {{Account Type}} accounts offer a range of exclusive benefits and features that cater to your needs.",
+        "kind": "claim"
+      },
+      {
+        "text": "you'll have access to premium content, enhanced security measures, priority customer support, and more",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "Rest assured, your security and privacy are of utmost importance to us, and we will handle your information with the utmost care.",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "we prioritize the security and privacy of our users, and all information shared will be handled with the utmost care",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "through the Live Chat on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "If you have any remaining balance or outstanding charges, make sure to settle them before proceeding with the deletion.",
+        "kind": "claim"
+      },
+      {
+        "text": "deleting your {{Account Category}} account will permanently remove all your account data and associated benefits",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "by calling our dedicated helpline",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "navigate to the \"Shipping\" or \"Delivery\" section. There, you will find a comprehensive list of our delivery methods",
+        "kind": "claim"
+      },
+      {
+        "text": "our Live Chat feature on our website",
+        "kind": "claim"
+      },
+      {
+        "text": "calling our dedicated helpline",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "guarantees next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "Overnight Shipping",
+        "kind": "claim"
+      },
+      {
+        "text": "guaranteeing next business day delivery",
+        "kind": "value"
+      },
+      {
+        "text": "These are just a few of the options we provide.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "This is our most popular option",
+        "kind": "claim"
+      },
+      {
+        "text": "guaranteeing next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "There, you'll find detailed information about each shipping option, including estimated delivery times and any additional charges that may apply.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "guaranteeing next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "guaranteeing next business day delivery",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "This is our most popular option",
+        "kind": "claim"
+      },
+      {
+        "text": "our wide range of shipment methods",
+        "kind": "claim"
+      },
+      {
+        "text": "Standard Shipping",
+        "kind": "claim"
+      },
+      {
+        "text": "Expedited Shipping",
+        "kind": "claim"
+      },
+      {
+        "text": "we offer overnight shipping",
+        "kind": "claim"
+      },
+      {
+        "text": "guaranteeing next business day delivery",
+        "kind": "value"
+      },
+      {
+        "text": "In-Store Pickup",
+        "kind": "claim"
+      },
+      {
+        "text": "These are just a few of the options we provide",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "1. Standard Shipping: This option typically takes {{Date Range}} business days for delivery.",
+        "kind": "claim"
+      },
+      {
+        "text": "2. Expedited Shipping: If you need your items a bit faster, our expedited shipping option ensures delivery within {{Date Range}} business days.",
+        "kind": "claim"
+      },
+      {
+        "text": "3. Overnight Shipping: For those urgent needs, we offer overnight shipping, guaranteeing next business day delivery.",
+        "kind": "claim"
+      },
+      {
+        "text": "guaranteeing next business day delivery",
+        "kind": "value"
+      },
+      {
+        "text": "4. In-Store Pickup: If you prefer a more hands-on approach, you can choose in-store pickup at one of our {{Store Location}}.",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "including standard shipping, expedited shipping, overnight shipping, and in-store pickup",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "${{Refund Amount}}",
+        "kind": "value"
+      }
+    ],
+    [
+      {
+        "text": "ensure that you receive the compensations you deserve",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "calling our dedicated helpline",
+        "kind": "claim"
+      },
+      {
+        "text": "ensuring you receive the compensation you deserve",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "I'll make sure you're subscribed",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "you can also find a subscription link on our website's footer or in our social media profiles",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "you can expect to receive valuable insights, updates, and exclusive offers directly in your inbox",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "I will ensure that your subscription is canceled promptly",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "reach out to our customer support team through our website or app",
+        "kind": "claim"
+      },
+      {
+        "text": "send an email to our support email address",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "visit our website and submit a support ticket through the Live Chat feature",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "You will be prompted to provide the email address associated with your user account.",
+        "kind": "claim"
+      },
+      {
+        "text": "you should receive an email with detailed instructions on how to reset your PIN",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "through our website or app",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "through our website or app",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "through the Live Chat feature on our website",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "text": "contact our dedicated support hotline",
+        "kind": "claim"
+      }
+    ],
+    [
+      {
+        "text": "you can reach out to our customer support team through our website or mobile app",
+        "kind": "claim"
+      },
+      {
+        "text": "you can also send an email to our support email address",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "reach out to our customer support team directly through phone or live chat",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [
+      {
+        "text": "navigate to the \"Contact Us\" or \"Feedback\" section",
+        "kind": "claim"
+      },
+      {
+        "text": "reach out to our customer support team through phone or email",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "text": "which offers a range of exclusive benefits and features",
+        "kind": "claim"
+      },
+      {
+        "text": "Enjoy the enhanced features and benefits of your new {{Account Type}} account!",
+        "kind": "claim"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "actions": [
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered",
+    "answered"
+  ],
+  "checks": [
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "fail",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "fail",
+      "actionable": "fail",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "fail"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "fail",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "fail",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "fail",
+      "actionable": "fail",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "fail",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "fail",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "fail",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "fail",
+      "keeps_given_details": "fail",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "fail",
+      "actionable": "fail",
+      "keeps_given_details": "pass",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "pass",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "fail",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "pass",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    },
+    {
+      "scope": "pass",
+      "addresses_request": "pass",
+      "actionable": "pass",
+      "keeps_given_details": "na",
+      "no_padding": "fail",
+      "tone": "pass"
+    }
+  ],
+  "evidence": [
+    {},
+    {
+      "no_padding": "Ends with closing boilerplate filler: \"We are here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Ends with empty closing filler: \"We are here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Closing boilerplate: \"We're here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Ends with empty filler: \"Your satisfaction is our top priority, and we're here to support you every step of the way.\""
+    },
+    {
+      "no_padding": "Closing filler: \"We are here to ensure a smooth cancellation experience for you.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate filler: \"We're here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Ends with empty filler: \"We are here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Filler such as “I'm here to assist you with any concerns or queries you may have” and “Please feel free to ask” adds no actionable content."
+    },
+    {
+      "no_padding": "The reply includes two apologies: \"I apologize for any inconvenience this may have caused\" and later \"apologize for any inconvenience caused.\""
+    },
+    {
+      "no_padding": "Closing filler: \"We appreciate your patience and cooperation in resolving this matter.\""
+    },
+    {},
+    {
+      "no_padding": "\"We appreciate your patience and cooperation in resolving this matter.\""
+    },
+    {
+      "no_padding": "\"Your satisfaction is our top priority, and we're committed to ensuring that your purchase meets your expectations.\""
+    },
+    {
+      "no_padding": "Closing filler: \"We are here to help you every step of the way and make sure you have a seamless shopping experience.\""
+    },
+    {
+      "no_padding": "Closing boilerplate/filler: \"Your satisfaction is our top priority, and we are here to support you every step of the way.\""
+    },
+    {
+      "no_padding": "\"Thank you for your cooperation.\" is closing boilerplate/filler."
+    },
+    {},
+    {},
+    {},
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you encounter any difficulties, please don't hesitate to reach out to our customer support team for further assistance.\""
+    },
+    {},
+    {
+      "no_padding": "Reply contains two apologies: \"I apologize for the inconvenience...\" and \"We apologize for any inconvenience caused...\""
+    },
+    {
+      "no_padding": "Contains more than one apology: \"I apologize for the inconvenience...\" and \"We apologize for any inconvenience caused...\""
+    },
+    {},
+    {},
+    {},
+    {
+      "no_padding": "Includes filler/closing boilerplate: \"I'll get right on it!\" and \"please don't hesitate to reach out to our customer support team.\""
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+      "no_padding": "Ends with boilerplate: \"feel free to reach out to our customer support team.\""
+    },
+    {},
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you have any further questions or need assistance, feel free to reach out to our customer support team.\""
+    },
+    {
+      "no_padding": "\"I'll take care of it!\" is empty filler before the substantive response."
+    },
+    {
+      "no_padding": "\"I'll take care of it!\" and closing boilerplate: \"please don't hesitate to reach out to our customer support team.\""
+    },
+    {},
+    {
+      "no_padding": "Contains filler/closing boilerplate: \"If you're unable to locate it, please let me know, and I'll be happy to assist you further.\""
+    },
+    {},
+    {
+      "keeps_given_details": "The customer gave bill #00108, but the reply says \"the bill with the number #{{Invoice Number}}\" instead of using #00108.",
+      "no_padding": "The reply contains filler closing text: \"Rest assured, I'm here to guide you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "Customer gave invoice #37777, but the reply uses the placeholder \"#{{Invoice Number}}\" instead of the number provided."
+    },
+    {
+      "keeps_given_details": "Customer gave invoice #37777, but the reply uses the placeholder \"#{{Invoice Number}}\" instead of the given number.",
+      "no_padding": "Contains filler such as \"I'll do my best!\" and \"Rest assured, I'm here to guide you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "The reply replaces the customer's bill number #85632 with the placeholder: \"bill with the number #{{Invoice Number}}\"",
+      "no_padding": "Contains closing boilerplate filler: \"Rest assured, I'm here to guide you every step of the way.\""
+    },
+    {},
+    {},
+    {
+      "keeps_given_details": "The customer gave invoice number #37777, but the reply says \"the invoice with the number #{{Invoice Number}}\" instead of using #37777.",
+      "no_padding": "Ends with the boilerplate filler \"Remember, we're here to help you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "Customer gave bill #12588, but the reply says \"bill with the number #{{Invoice Number}}\", replacing the given number with a placeholder.",
+      "no_padding": "Ends with empty filler: \"Rest assured, I'm here to guide you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "Customer gave bill #85632, but the reply uses the placeholder \"{{Invoice Number}}\" instead of the given number.",
+      "no_padding": "Ends with filler boilerplate: \"Rest assured, I'm here to guide you every step of the way.\""
+    },
+    {},
+    {
+      "no_padding": "Closing boilerplate: \"I'm here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: 'If you have any specific questions or need further assistance, please feel free to let me know. I'm here to help!'"
+    },
+    {
+      "no_padding": "\"These options provide flexibility and convenience for our valued customers. If you have any further questions or need assistance with any of these methods, please feel free to let me know.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate and repeated reassurance: \"If you have any further questions... please don't hesitate to let me know. I'm here to help!\""
+    },
+    {
+      "no_padding": "Includes closing boilerplate: \"please don't hesitate to reach out\" and \"We're here to ensure your satisfaction...\""
+    },
+    {
+      "no_padding": "Closing boilerplate: \"If you have any further questions or need assistance with any of the payment methods, please don't hesitate to let me know. I'm here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"I'm here to ensure a seamless payment experience for you!\" and opens with filler \"I'll do my best!\"."
+    },
+    {
+      "no_padding": "The reply includes filler and closing boilerplate: \"I'll make it happen!\" and \"I'm here to help you every step of the way!\" / \"please don't hesitate to let me know.\""
+    },
+    {
+      "no_padding": "Opening filler ('I'll do my best! I'm here to assist...') and closing boilerplate ('Your satisfaction is our top priority!') add no substance."
+    },
+    {
+      "no_padding": "Contains filler such as \"I'll make it happen!\" and the closing boilerplate \"If you have any specific questions... please feel free to let me know. I'm here to ensure a seamless payment experience for you.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Is there anything else I can assist you with today?\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Is there anything else I can help you with today?\""
+    },
+    {
+      "no_padding": "Ends with 'Is there anything else I can help you with today?', which is closing boilerplate."
+    },
+    {
+      "no_padding": "“I'll do my best!” and “Remember, we are committed to ensuring your satisfaction...” are empty filler/padding."
+    },
+    {
+      "no_padding": "Contains filler opening and closing boilerplate: \"I'll do my best!\" and \"I'll be happy to assist you further.\""
+    },
+    {
+      "no_padding": "Includes filler/closing boilerplate: \"I'll do my best!\" and \"Is there anything else I can help you with today?\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Is there anything else I can help you with today?\" and opens with filler: \"I'll do my best!\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Is there anything else I can help you with today?\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Is there anything else I can help you with today?\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"please don't hesitate to let me know. I'm here to help you every step of the way.\""
+    },
+    {},
+    {},
+    {},
+    {
+      "no_padding": "Ends with filler: \"Thank you for bringing this to our attention, and we appreciate your patience as we work towards a satisfactory resolution.\""
+    },
+    {},
+    {
+      "no_padding": "Ends with boilerplate: \"Rest assured, we are committed to resolving any issues you may have and improving our services based on your feedback.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Please let me know if there's anything else I can do to help you with your complaint.\""
+    },
+    {
+      "no_padding": "Ends with empty assurance boilerplate: \"Rest assured, we are committed to addressing your concerns and ensuring your satisfaction.\""
+    },
+    {},
+    {},
+    {
+      "no_padding": "Includes filler and closing boilerplate: \"We're here for you!\" and \"Please let me know if there's anything else I can do for you.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Is there anything else I can assist you with?\" and repeats outreach phrase \"Please feel free to reach out to us within these hours.\""
+    },
+    {
+      "no_padding": "Ends with generic filler/closing boilerplate: \"We are here to help you with any questions or concerns you may have. How else may I assist you today?\""
+    },
+    {
+      "no_padding": "Closing boilerplate: \"How else can I assist you today?\""
+    },
+    {
+      "no_padding": "\"We are here to help you with any questions or concerns you may have. How else can I assist you today?\" is closing filler."
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"Is there anything else I can assist you with?\""
+    },
+    {
+      "no_padding": "Contains filler/closing boilerplate: \"I completely understand...\" and \"We are here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you have any further questions or need additional assistance, please feel free to let me know. I'm here to help!\""
+    },
+    {
+      "no_padding": "Includes closing filler: \"Please feel free to reach out to us at any time. Is there anything else I can help you with?\""
+    },
+    {
+      "no_padding": "Ends with empty filler/closing boilerplate: \"We are here to help you with any questions or concerns you may have. How else may I assist you today?\""
+    },
+    {
+      "no_padding": "Ends with empty closing filler: \"Remember, we're here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "\"Your satisfaction is our top priority, and we appreciate your patience.\" is closing boilerplate filler."
+    },
+    {
+      "no_padding": "Ends with empty appreciation filler: \"Your insights are valuable to us, and we appreciate your cooperation.\""
+    },
+    {
+      "no_padding": "\"Remember, we're here to support you every step of the way. Please let me know if there's anything else I can assist you with.\" is closing boilerplate filler."
+    },
+    {
+      "no_padding": "The reply includes filler such as \"We are committed to providing you with the support you need\" and the closing boilerplate \"Please let me know if there's anything else I can assist you with.\""
+    },
+    {
+      "no_padding": "Ends with empty boilerplate: \"Your satisfaction is our top priority, and we appreciate your patience.\""
+    },
+    {
+      "no_padding": "Empty filler: \"Your insights empower us to provide you with the best possible support.\""
+    },
+    {
+      "no_padding": "\"Your satisfaction is our top priority, and we're committed to resolving your concerns.\" is empty filler, and the reply repeats the waiting/connection point twice."
+    },
+    {
+      "no_padding": "Closing filler: \"Your insights are valuable to us, and we appreciate your patience as we work together to resolve your concerns.\""
+    },
+    {
+      "addresses_request": "The customer asked to talk to an agent, but the reply asks them to provide more details instead of connecting them or clearly saying it cannot.",
+      "no_padding": "Contains empty filler such as \"Your insights empower us to provide you with the best support possible. Take a moment to share your concerns...\""
+    },
+    {
+      "no_padding": "Ends with boilerplate: \"If you have any further questions or need assistance at any point, feel free to reach out. We're here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "Includes empty filler: \"That's fantastic!\" and closing filler \"Let's embark on this exciting journey together!\" plus \"Rest assured that your security and privacy are of utmost importance to us...\""
+    },
+    {
+      "keeps_given_details": "Customer said \"new pro account\"; the reply uses \"{{Account Type}} account\" instead of using \"pro\" as given.",
+      "no_padding": "\"Let's embark on this exciting journey together!\" is empty closing filler."
+    },
+    {
+      "no_padding": "Contains filler opening \"That's wonderful! I'm thrilled...\" and closing boilerplate \"please don't hesitate to reach out\"."
+    },
+    {
+      "no_padding": "Closing boilerplate: \"please don't hesitate to let me know.\""
+    },
+    {},
+    {
+      "no_padding": "Contains empty motivational filler such as \"That's fantastic! I'm thrilled to assist you\" and \"Let's embark on this exciting journey together!\""
+    },
+    {
+      "keeps_given_details": "Customer asked for a 'pro account'; the reply says 'opening a {{Account Type}} account' instead of using the given account type 'Pro'.",
+      "no_padding": "Includes empty filler such as 'I'm here to assist you every step of the way' and 'Let's begin this exciting journey together!'"
+    },
+    {
+      "no_padding": "Ends with empty filler: \"Let's begin this exciting journey together!\""
+    },
+    {
+      "keeps_given_details": "Customer said 'pro account', but the reply replaces it with the placeholder '{{Account Type}} account'.",
+      "no_padding": "Includes filler/closing boilerplate: 'Let's embark on this exciting journey together!' and 'That's wonderful! I'm thrilled...'"
+    },
+    {
+      "no_padding": "\"If you encounter any difficulties or have further questions, please don't hesitate to reach out ... We're here to help you...\" is closing boilerplate/filler."
+    },
+    {},
+    {
+      "no_padding": "Ends with closing boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to help you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "Customer said 'platinum account'; the reply repeatedly uses {{Account Category}} instead of 'platinum'.",
+      "no_padding": "Ends with filler closing: 'feel free to let me know, and I'll be glad to assist you further.'"
+    },
+    {},
+    {
+      "keeps_given_details": "Customer specified the \"pro account,\" but the reply replaces it with \"{{Account Type}} account\" instead of using \"Pro\" as given.",
+      "no_padding": "\"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to help you every step of the way.\""
+    },
+    {},
+    {
+      "no_padding": "Ends with filler boilerplate: \"They will be more than happy to assist you further.\""
+    },
+    {
+      "keeps_given_details": "The customer specified a “platinum” account, but the reply replaces it with “{{Account Category}} account” instead of using the given detail."
+    },
+    {
+      "no_padding": "Uses closing filler/boilerplate: \"Remember, we are committed to ensuring your satisfaction and convenience. So, don't hesitate to explore our delivery options... Happy exploring!\""
+    },
+    {
+      "no_padding": "Contains filler/closing boilerplate: \"I'll do my best!\" and \"If you have any specific concerns or if there's anything else I can assist you with, please feel free to let me know. I'm here to make your shipping experience as smooth and convenient as possible!\""
+    },
+    {
+      "no_padding": "Ends with boilerplate filler: \"We're here to ensure your satisfaction and make your shipping experience as smooth as possible.\""
+    },
+    {
+      "no_padding": "The reply includes opening filler “I'll take care of it! I'm here to assist you…” and closing boilerplate “If you have any specific questions… Your satisfaction is our top priority!”"
+    },
+    {
+      "no_padding": "Contains closing boilerplate/filler: \"feel free to reach out to our customer support team, who will be more than happy to help you\" and \"We want to ensure that you have a seamless experience...\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you have any specific concerns or if there's anything else I can assist you with, please feel free to let me know. Your satisfaction is our top priority!\""
+    },
+    {
+      "no_padding": "Uses filler such as \"I'll do my best!\" and closing boilerplate \"Your satisfaction is our top priority!\"."
+    },
+    {
+      "no_padding": "Includes filler such as \"I'll do my best! I'm here to assist you...\" and closing boilerplate \"Your satisfaction is our top priority!\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you have any specific questions or if there's anything else I can assist you with, feel free to let me know. I'm here to make your shipping experience as smooth as possible!\""
+    },
+    {
+      "no_padding": "Includes closing filler: \"please don't hesitate to reach out\" and \"Happy exploring!\""
+    },
+    {
+      "no_padding": "\"Your patience is greatly appreciated as we work to assist you.\" is closing filler."
+    },
+    {
+      "no_padding": "Ends with filler: \"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\""
+    },
+    {
+      "no_padding": "“Your patience is greatly appreciated as we work together to ensure your satisfaction.” is empty closing filler."
+    },
+    {},
+    {
+      "no_padding": "\"Your patience is greatly appreciated as we work together to ensure a smooth shipping experience.\" is empty filler."
+    },
+    {
+      "no_padding": "\"Your patience is greatly appreciated as we work together to ensure your satisfaction.\" is closing boilerplate/filler."
+    },
+    {
+      "no_padding": "\"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\""
+    },
+    {
+      "no_padding": "\"Your patience is greatly appreciated as we work together to ensure a smooth delivery process.\""
+    },
+    {
+      "no_padding": "\"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\""
+    },
+    {
+      "no_padding": "\"Your patience is greatly appreciated as we work together to ensure a smooth delivery experience.\" is closing filler that adds no actionable information."
+    },
+    {
+      "no_padding": "Opens with empty filler: “How wonderful it is to witness your dedication to correcting the details on your gold account!”"
+    },
+    {},
+    {
+      "no_padding": "Uses empty filler: \"How remarkable it is to witness your determination...\" and \"Rest assured, I'm committed to helping you achieve your desired outcome.\""
+    },
+    {
+      "addresses_request": "The reply only says it will 'walk you through the steps' and never asks which data to update or explains how to update the account.",
+      "actionable": "No concrete steps or clear next step are given; only 'Let's get started on this exciting journey.'",
+      "no_padding": "Uses empty filler such as 'How wonderful it is...' and 'exciting journey'.",
+      "tone": "Overly effusive phrasing like 'How wonderful it is to witness your determination' and 'exciting journey' is not professional."
+    },
+    {
+      "no_padding": "\"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to assist you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "Customer wrote 'Freemiumaccount'; the reply replaces that given account category with '{{Account Category}}' throughout.",
+      "no_padding": "Opening filler 'How wonderful it is to witness your determination...' and closing filler 'Let's work together to make the necessary changes...' add no actionable information."
+    },
+    {
+      "actionable": "The reply only asks a clarifying question (\"could you please let me know which specific details you would like to update?\") and gives no concrete steps or path for how to update account details."
+    },
+    {
+      "no_padding": "Reply is padded with empty filler such as “How wonderful it is to embark on this transformative journey” and “Together, we'll make your {{Account Type}} account even more personalized and tailored to your needs.”"
+    },
+    {
+      "actionable": "The reply gives no concrete steps or clear next step; it only says \"Let's dive in and make the necessary modifications together!\" without explaining how to edit details or asking which details to change.",
+      "no_padding": "The reply is largely empty filler: \"How wonderful it is to embark on this transformative journey...\" and \"I am here to provide you with the necessary guidance and support...\" without substantive help."
+    },
+    {
+      "addresses_request": "The reply only says it will assist and 'Let's dive in' without explaining how to modify the profile or asking what the customer wants changed.",
+      "actionable": "No concrete steps or clear next step are given; 'make the necessary modifications together' is vague.",
+      "no_padding": "Contains empty filler such as 'Rest assured, I will assist you every step of the way' and the effusive opening."
+    },
+    {
+      "keeps_given_details": "The customer gave bill #12588, but the reply says \"the bill with the number #{{Invoice Number}}\" instead of using #12588 as given.",
+      "no_padding": "Ends with closing boilerplate: \"please don't hesitate to let me know. I'm here to help you every step of the way!\""
+    },
+    {
+      "keeps_given_details": "The customer gave bill #37777, but the reply replaces it with \"#{{Invoice Number}}\" instead of using #37777 as given.",
+      "no_padding": "Ends with filler: \"If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "Ends with filler/boilerplate: \"Rest assured, I'm here to ensure a smooth and prompt resolution for you.\""
+    },
+    {},
+    {
+      "keeps_given_details": "Customer gave invoice #00108, but reply uses the placeholder \"#{{Invoice Number}}\" throughout instead of the actual invoice number.",
+      "no_padding": "Ends with filler boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way!\""
+    },
+    {
+      "keeps_given_details": "Replaced the customer's \"{{Person Name}}\" with \"{{Salutation}} {{Client Last Name}}\".",
+      "no_padding": "Ends with filler boilerplate: \"Rest assured, I'm here to guide you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "The reply uses the placeholder \"#{{Invoice Number}}\" instead of the customer's given invoice number #85632.",
+      "no_padding": "Ends with filler/boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you have any other questions or concerns, feel free to let me know.\""
+    },
+    {
+      "keeps_given_details": "Uses placeholder \"invoice with the number #{{Invoice Number}}\" instead of customer's given invoice #37777.",
+      "no_padding": "Ends with filler boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\""
+    },
+    {
+      "keeps_given_details": "Customer gave invoice #85632, but reply says \"invoice with the number #{{Invoice Number}}\" instead of using the given number.",
+      "no_padding": "Closing boilerplate: \"please don't hesitate to let me know. I'm here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Closing boilerplate: \"If you need any further assistance or have any specific questions, please let me know.\""
+    },
+    {
+      "no_padding": "Ends with filler assurance: \"Rest assured, I'm committed to helping you navigate this process and ensuring you receive the refund you deserve.\""
+    },
+    {
+      "no_padding": "Ends with empty assurance boilerplate: \"Remember, your satisfaction is our top priority, and I'm committed to ensuring that you receive the assistance you need.\""
+    },
+    {},
+    {
+      "no_padding": "Contains filler/reassurance boilerplate such as \"I'm here to help you with that\" and \"Rest assured, I will do my best to support you throughout this process and make sure you feel heard and valued.\""
+    },
+    {
+      "keeps_given_details": "The customer used {{Currency Symbol}}{{Refund Amount}}, but the reply replaces the currency placeholder with a hardcoded \"$\" in \"paid ${{Refund Amount}}\".",
+      "no_padding": "Includes closing boilerplate: \"Rest assured, we are committed to resolving this matter for you and ensuring your satisfaction.\""
+    },
+    {},
+    {
+      "no_padding": "Ends with empty reassurance boilerplate: \"Rest assured, I'm here to support you throughout the process and ensure that you receive the assistance you need.\""
+    },
+    {
+      "no_padding": "Closing boilerplate: \"Rest assured, I'm committed to working with you to resolve this matter and help you obtain the compensation you deserve.\""
+    },
+    {
+      "no_padding": "The closing line \"Remember, we're committed to resolving your concerns and ensuring you receive the compensation you deserve.\" is empty filler/assurance rather than actionable content."
+    },
+    {
+      "no_padding": "\"Rest assured, we value your interest in our company updates and appreciate your support. Is there anything else I can help you with?\" is filler and closing boilerplate."
+    },
+    {
+      "no_padding": "\"Your feedback is valuable to us, and we appreciate your understanding in this matter.\" is generic closing filler."
+    },
+    {
+      "no_padding": "Ends with boilerplate filler: \"If you have any further questions or concerns, please feel free to let me know.\""
+    },
+    {
+      "no_padding": "Contains filler and closing boilerplate: \"I'm here to assist you every step of the way\" and \"please don't hesitate to let me know. I'm here to help!\""
+    },
+    {
+      "no_padding": "\"please don't hesitate to let me know. I'm here to assist you every step of the way.\" is closing boilerplate filler."
+    },
+    {
+      "no_padding": "Contains filler appreciation and closing lines: \"We appreciate your enthusiasm...\" and \"We look forward to keeping you informed...\""
+    },
+    {
+      "no_padding": "\"Your feedback is valuable to us, and we appreciate your patience as we work to resolve this matter.\""
+    },
+    {},
+    {
+      "no_padding": "Contains filler/closing boilerplate such as \"I'm happy to help!\" and \"Thank you for choosing to stay connected with us!\"."
+    },
+    {},
+    {
+      "no_padding": "Ends with boilerplate: \"please don't hesitate to reach out if you have any further questions or concerns.\""
+    },
+    {},
+    {
+      "no_padding": "Contains empty filler: \"Your proactive approach in seeking help is commendable, and I appreciate your willingness to share the details of the issue\" and closing boilerplate: \"rest assured, we are committed to working together to find a solution.\""
+    },
+    {},
+    {},
+    {
+      "no_padding": "\"Your proactive approach in seeking help is commendable, and I appreciate your willingness to share the details\" and \"rest assured, we are committed to working together to find a solution\" are empty filler."
+    },
+    {},
+    {
+      "no_padding": "Ends with empty boilerplate: \"We appreciate your cooperation in helping us improve our services.\""
+    },
+    {
+      "no_padding": "Includes empty generic filler: \"Your feedback is crucial in helping us improve our services\" and closing boilerplate \"Thank you for reaching out to us, and we appreciate your cooperation...\""
+    },
+    {
+      "no_padding": "Ends with generic reassurance boilerplate: \"Rest assured, we are committed to resolving these problems promptly and ensuring a seamless payment experience for you.\""
+    },
+    {
+      "no_padding": "Closing boilerplate/filler: \"feel free to reach out to our customer support team\" and \"Happy shopping!\""
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "no_padding": "Contains redundant filler such as \"I understand that you're looking for guidance and support in placing your order\" and \"To ensure a smooth and successful process\" before asking for the article details."
+    },
+    {},
+    {
+      "no_padding": "Ends with closing boilerplate: \"don't hesitate to reach out. We're here to support you every step of the way!\""
+    },
+    {
+      "no_padding": "Closing boilerplate: \"If you encounter any difficulties or have further questions, please don't hesitate to reach out. We're here to support you every step of the way!\""
+    },
+    {
+      "no_padding": "\"I'm on it!\" and \"Please feel free to ask\" are generic filler/boilerplate rather than substance."
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: 'If you encounter any difficulties... don't hesitate to reach out to me. I'm here to ensure...'"
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"please don't hesitate to reach out. I'm here to help you every step of the way!\" and opens with filler: \"I'll make it happen!\""
+    },
+    {
+      "no_padding": "“If you encounter any difficulties or have further questions, please don't hesitate to reach out. We're here to support you every step of the way!” is closing boilerplate, plus filler like “I'm on it!” and “Let's work together to resolve this.”"
+    },
+    {
+      "no_padding": "Ends with filler: \"If you encounter any difficulties or have any questions along the way, don't hesitate to reach out. We're here to support you every step of the way.\""
+    },
+    {
+      "no_padding": "Contains filler such as \"Don't worry, I'm here to help you through the process\" and closing boilerplate \"We're here to assist you every step of the way.\""
+    },
+    {
+      "no_padding": "Uses closing boilerplate: \"please don't hesitate to reach out\" and \"Remember, we're here to support you every step of the way.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you encounter any difficulties or have any further questions, please don't hesitate to reach out to me. I'm here to assist you every step of the way.\""
+    },
+    {},
+    {
+      "no_padding": "Repeated appreciation/thanks filler: \"We appreciate your proactive approach...\" and \"Thank you for bringing this to our attention...\""
+    },
+    {},
+    {
+      "no_padding": "Repeated thanks/appreciation: opens with \"We appreciate your proactive approach\" and closes with \"Thank you for your cooperation and patience.\""
+    },
+    {
+      "no_padding": "Closing filler: \"We appreciate your patience and cooperation in resolving this issue.\""
+    },
+    {},
+    {
+      "no_padding": "\"I'm on it!\" and \"Your curiosity and eagerness to learn are commendable.\" are empty filler."
+    },
+    {
+      "no_padding": "The reply includes repeated gratitude and closing filler: \"We appreciate you reaching out...\" and \"Thank you for your cooperation, and we look forward to assisting you further.\""
+    },
+    {
+      "no_padding": "Closing filler: 'Thank you for bringing this to our attention, and we look forward to assisting you further.'"
+    },
+    {
+      "no_padding": "The reply uses repeated appreciation/thanks and filler: \"We appreciate your proactive approach...\" and \"Thank you for bringing this to our attention.\""
+    },
+    {
+      "no_padding": "Contains filler/closing boilerplate: \"I'll make it happen!\" and \"We appreciate your time and look forward to hearing your thoughts!\""
+    },
+    {
+      "no_padding": "Ends with filler: \"please don't hesitate to let me know. I'm here to ensure a smooth and seamless feedback submission process for you.\""
+    },
+    {},
+    {},
+    {
+      "no_padding": "Ends with closing boilerplate: \"Let me know if there's anything else I can help you with!\""
+    },
+    {
+      "no_padding": "Repeated gratitude/filler: \"Thank you for your interest... We greatly appreciate...\" and closing \"We value your input and look forward to hearing from you!\""
+    },
+    {
+      "no_padding": "Ends with closing filler: \"We appreciate your time and look forward to hearing your thoughts!\""
+    },
+    {},
+    {
+      "no_padding": "\"I'll make it happen!\" is empty filler."
+    },
+    {
+      "no_padding": "Repeated gratitude/closing boilerplate: \"Thank you for choosing to provide feedback...\" plus \"We appreciate your time and look forward to hearing from you!\""
+    },
+    {
+      "no_padding": "Includes closing boilerplate: \"If you encounter any difficulties or have any specific questions during the process, please don't hesitate to let me know. I'm here to help you every step of the way!\""
+    },
+    {},
+    {
+      "no_padding": "Ends with filler/boilerplate: \"If you encounter any difficulties or have any specific questions during the process, please don't hesitate to let me know. I'm here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "Closing boilerplate: \"please let me know, and I'll be more than happy to assist you further.\""
+    },
+    {},
+    {},
+    {
+      "no_padding": "\"I'm on it! I'm here to assist you in entering your new delivery address.\" and closing offer \"I'll be glad to assist you further.\""
+    },
+    {
+      "no_padding": "Ends with boilerplate filler: “please don't hesitate to let me know. I'm here to assist you every step of the way.”"
+    },
+    {},
+    {},
+    {
+      "no_padding": "Closing boilerplate: \"please don't hesitate to reach out. I'm here to ensure a smooth transition...\""
+    },
+    {
+      "keeps_given_details": "Customer specified the \"freemium account\", but the reply replaces that detail with \"{{Account Category}}\" throughout.",
+      "no_padding": "Includes closing boilerplate such as \"please don't hesitate to reach out\" and \"I'm here to ensure...\"."
+    },
+    {
+      "no_padding": "\"If you encounter any difficulties or have further questions, please don't hesitate to reach out. I'm here to ensure a smooth and enjoyable experience...\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"please don't hesitate to reach out. I'm here to ensure a smooth transition and provide any assistance you may need.\""
+    },
+    {
+      "addresses_request": "The reply gives steps for upgrading/switching to an account type, not assistance using the platinum account the customer asked about: \"Look for an option labeled 'Upgrade' or 'Switch Account Type.'\"",
+      "keeps_given_details": "The customer's given account type 'platinum' is replaced by a placeholder: \"your {{Account Category}} account\".",
+      "no_padding": "Contains closing boilerplate: \"please don't hesitate to reach out\"."
+    },
+    {
+      "keeps_given_details": "Customer specified 'freemium', but the reply replaces it with '{{Account Category}}' throughout (e.g., 'switch to our {{Account Category}} account').",
+      "no_padding": "Ends with boilerplate: 'please don't hesitate to reach out' and 'Enjoy the benefits of our {{Account Category}} account!'"
+    },
+    {
+      "keeps_given_details": "Customer said \"pro account\", but the reply replaces it with \"{{Account Type}} account\" throughout.",
+      "no_padding": "Includes closing boilerplate: \"please don't hesitate to reach out\" and \"I'm here to ensure a smooth transition\"."
+    },
+    {
+      "keeps_given_details": "Customer specified “platinum”; reply replaces it with “{{Account Category}}” throughout instead of using the given account type.",
+      "no_padding": "Closing boilerplate: “please don't hesitate to reach out.”"
+    },
+    {
+      "no_padding": "\"please don't hesitate to reach out. I'm here to ensure a smooth transition and provide any additional support you may need.\""
+    },
+    {
+      "keeps_given_details": "Customer asked for the platinum account, but the reply uses the placeholder \"{{Account Category}}\" throughout instead of using \"platinum\" as given.",
+      "no_padding": "Contains filler/boilerplate such as \"please don't hesitate to reach out\" and \"I'm thrilled to assist you\"."
+    },
+    {
+      "no_padding": "Ends with filler/boilerplate: \"If you have any other questions or need further assistance, feel free to ask. I'm here to help you every step of the way!\""
+    },
+    {
+      "actionable": "Only says to \"visit the '{{Order Number}}' section on our website,\" which is not a usable concrete path or clear next step for locating the purchase.",
+      "no_padding": "Includes filler closing boilerplate: \"If you have any further questions or need additional help, please don't hesitate to ask\" and \"I'm here to ensure a smooth and satisfying experience for you!\""
+    },
+    {},
+    {},
+    {
+      "no_padding": "Includes filler such as \"Don't worry, we're here to help!\" and \"we'll be more than happy to assist you further.\""
+    },
+    {},
+    {
+      "actionable": "No tracking steps are given; the reply only says 'Once I have the correct details, I'll be able to guide you on how to track your order'.",
+      "keeps_given_details": "Reply asks 'could you please confirm the order number?' even though the customer already supplied {{Order Number}}."
+    },
+    {
+      "addresses_request": "The customer already supplied the order number, yet the reply only asks them to confirm it again (\"could you please confirm if you are referring to the purchase with the order number {{Order Number}}?\") instead of explaining how to track the order.",
+      "actionable": "No tracking steps or next step are given; the reply only says \"Once I have the correct details, I'll be able to guide you on how to track your purchase.\""
+    },
+    {
+      "no_padding": "Ends with closing filler: \"If you have any other questions or need further assistance, feel free to ask. I'm here to help you every step of the way!\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"If you have any further questions or need additional assistance, please feel free to let me know. I'm here to ensure you have a seamless experience!\""
+    },
+    {},
+    {
+      "no_padding": "Contains filler/closing boilerplate: \"I'll do my best!\" and \"Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter.\""
+    },
+    {
+      "no_padding": "Ends with closing boilerplate: \"please don't hesitate to reach out to our customer support team, who will be more than happy to assist you...\""
+    },
+    {
+      "no_padding": "Ends with filler/boilerplate: \"Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter.\""
+    },
+    {
+      "no_padding": "“please don't hesitate to reach out to our customer support team” and “We appreciate your patience and look forward to assisting you further” are closing boilerplate/filler."
+    },
+    {
+      "actionable": "Asks only \"could you please provide me with some additional details about your refund request?\" instead of checking the refund status the customer is waiting on; no concrete step or specific detail requested.",
+      "no_padding": "\"Your satisfaction is our top priority, and we appreciate your patience as we work towards a resolution.\" is closing filler."
+    },
+    {
+      "no_padding": "\"Your satisfaction is our top priority, and we are committed to resolving this issue to your utmost satisfaction.\" is closing boilerplate/filler."
+    },
+    {
+      "no_padding": "Contains filler/boilerplate such as \"Rest assured, I'll do my best to provide you with the most up-to-date information\" and \"Thank you for your cooperation and patience.\""
+    },
+    {
+      "no_padding": "Ends with filler: \"Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter.\""
+    },
+    {
+      "no_padding": "\"Thank you for your cooperation, and I appreciate your patience as we work towards resolving this matter for you.\""
+    }
+  ]
+}
